@@ -1,0 +1,162 @@
+[
+    {
+        "name": {
+            "english": "Pikachu"
+        },
+        "type": [
+            "Electric"
+        ],
+        "base": {
+            "HP": 35,
+            "Attack": 55,
+            "Defense": 40,
+            "Sp. Attack": 50,
+            "Sp. Defense": 50,
+            "Speed": 90
+        }
+    },
+    {
+        "name": {
+            "english": "Charmander"
+        },
+        "type": [
+            "Fire"
+        ],
+        "base": {
+            "HP": 39,
+            "Attack": 52,
+            "Defense": 43,
+            "Sp. Attack": 60,
+            "Sp. Defense": 50,
+            "Speed": 65
+        }
+    },
+    {
+        "name": {
+            "english": "Squirtle"
+        },
+        "type": [
+            "Water"
+        ],
+        "base": {
+            "HP": 44,
+            "Attack": 48,
+            "Defense": 65,
+            "Sp. Attack": 50,
+            "Sp. Defense": 64,
+            "Speed": 43
+        }
+    },
+    {
+        "name": {
+            "english": "losde"
+        },
+        "type": [
+            "piedra"
+        ],
+        "base": {
+            "HP": 100,
+            "Attack": 100,
+            "Defense": 100,
+            "Sp.Attack": 100,
+            "Sp.Defense": 100,
+            "Speed": 100
+        }
+    },
+    {
+        "name": {
+            "english": "marma"
+        },
+        "type": [
+            "tierra"
+        ],
+        "base": {
+            "HP": 100,
+            "Attack": 100,
+            "Defense": 100,
+            "Sp.Attack": 100,
+            "Sp.Defense": 100,
+            "Speed": 100
+        }
+    },
+    {
+        "name": {
+            "english": "newlosde"
+        },
+        "type": [
+            "100"
+        ],
+        "base": {
+            "HP": 100,
+            "Attack": 100,
+            "Defense": 100,
+            "Sp.Attack": 100,
+            "Sp.Defense": 100,
+            "Speed": 100
+        }
+    },
+    {
+        "name": {
+            "english": "LOSDE"
+        },
+        "type": [
+            "PIEDRA"
+        ],
+        "base": {
+            "HP": 100,
+            "Attack": 100,
+            "Defense": 100,
+            "Sp.Attack": 100,
+            "Sp.Defense": 100,
+            "Speed": 100
+        }
+    },
+    {
+        "name": {
+            "english": "losde"
+        },
+        "type": [
+            "tierra"
+        ],
+        "base": {
+            "HP": 100,
+            "Attack": 100,
+            "Defense": 1000,
+            "Sp.Attack": 100,
+            "Sp.Defense": 100,
+            "Speed": 100
+        }
+    },
+    {
+        "name": {
+            "english": "losde"
+        },
+        "type": [
+            "tierra,fuego"
+        ],
+        "base": {
+            "HP": 100,
+            "Attack": 100,
+            "Defense": 100,
+            "Sp.Attack": 100,
+            "Sp.Defense": 100,
+            "Speed": 100
+        }
+    },
+    {
+        "name": {
+            "english": "Snorlax"
+        },
+        "type": [
+            "Normal"
+        ],
+        "base": {
+            "HP": 160,
+            "Attack": 110,
+            "Defense": 65,
+            "Sp.Attack": 65,
+            "Sp.Defense": 110,
+            "Speed": 30
+        }
+    }
+]

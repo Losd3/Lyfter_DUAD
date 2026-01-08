@@ -1,0 +1,125 @@
+[
+  {
+    "name": { "english": "Bulbasaur" },
+    "type": ["Grass", "Poison"],
+    "level": 5,
+    "base": { "HP": 45, "Attack": 49, "Defense": 49, "Sp. Attack": 65, "Sp. Defense": 65, "Speed": 45 }
+  },
+  {
+    "name": { "english": "Ivysaur" },
+    "type": ["Grass", "Poison"],
+    "level": 16,
+    "base": { "HP": 60, "Attack": 62, "Defense": 63, "Sp. Attack": 80, "Sp. Defense": 80, "Speed": 60 }
+  },
+  {
+    "name": { "english": "Venusaur" },
+    "type": ["Grass", "Poison"],
+    "level": 32,
+    "base": { "HP": 80, "Attack": 82, "Defense": 83, "Sp. Attack": 100, "Sp. Defense": 100, "Speed": 80 }
+  },
+  {
+    "name": { "english": "Charmander" },
+    "type": ["Fire"],
+    "level": 5,
+    "base": { "HP": 39, "Attack": 52, "Defense": 43, "Sp. Attack": 60, "Sp. Defense": 50, "Speed": 65 }
+  },
+  {
+    "name": { "english": "Charmeleon" },
+    "type": ["Fire"],
+    "level": 16,
+    "base": { "HP": 58, "Attack": 64, "Defense": 58, "Sp. Attack": 80, "Sp. Defense": 65, "Speed": 80 }
+  },
+  {
+    "name": { "english": "Charizard" },
+    "type": ["Fire", "Flying"],
+    "level": 36,
+    "base": { "HP": 78, "Attack": 84, "Defense": 78, "Sp. Attack": 109, "Sp. Defense": 85, "Speed": 100 }
+  },
+  {
+    "name": { "english": "Squirtle" },
+    "type": ["Water"],
+    "level": 5,
+    "base": { "HP": 44, "Attack": 48, "Defense": 65, "Sp. Attack": 50, "Sp. Defense": 64, "Speed": 43 }
+  },
+  {
+    "name": { "english": "Wartortle" },
+    "type": ["Water"],
+    "level": 16,
+    "base": { "HP": 59, "Attack": 63, "Defense": 80, "Sp. Attack": 65, "Sp. Defense": 80, "Speed": 58 }
+  },
+  {
+    "name": { "english": "Blastoise" },
+    "type": ["Water"],
+    "level": 36,
+    "base": { "HP": 79, "Attack": 83, "Defense": 100, "Sp. Attack": 85, "Sp. Defense": 105, "Speed": 78 }
+  },
+  {
+    "name": { "english": "Pikachu" },
+    "type": ["Electric"],
+    "level": 18,
+    "base": { "HP": 35, "Attack": 55, "Defense": 40, "Sp. Attack": 50, "Sp. Defense": 50, "Speed": 90 }
+  },
+
+  {
+    "name": { "english": "Raichu" },
+    "type": ["Electric"],
+    "level": 30,
+    "base": { "HP": 60, "Attack": 90, "Defense": 55, "Sp. Attack": 90, "Sp. Defense": 80, "Speed": 110 }
+  },
+  {
+    "name": { "english": "Sandshrew" },
+    "type": ["Ground"],
+    "level": 12,
+    "base": { "HP": 50, "Attack": 75, "Defense": 85, "Sp. Attack": 20, "Sp. Defense": 30, "Speed": 40 }
+  },
+  {
+    "name": { "english": "Sandslash" },
+    "type": ["Ground"],
+    "level": 28,
+    "base": { "HP": 75, "Attack": 100, "Defense": 110, "Sp. Attack": 45, "Sp. Defense": 55, "Speed": 65 }
+  },
+  {
+    "name": { "english": "Nidoran♀" },
+    "type": ["Poison"],
+    "level": 10,
+    "base": { "HP": 55, "Attack": 47, "Defense": 52, "Sp. Attack": 40, "Sp. Defense": 40, "Speed": 41 }
+  },
+  {
+    "name": { "english": "Nidorina" },
+    "type": ["Poison"],
+    "level": 22,
+    "base": { "HP": 70, "Attack": 62, "Defense": 67, "Sp. Attack": 55, "Sp. Defense": 55, "Speed": 56 }
+  },
+
+  {
+    "name": { "english": "Gengar" },
+    "type": ["Ghost", "Poison"],
+    "level": 40,
+    "base": { "HP": 60, "Attack": 65, "Defense": 60, "Sp. Attack": 130, "Sp. Defense": 75, "Speed": 110 }
+  },
+  {
+    "name": { "english": "Onix" },
+    "type": ["Rock", "Ground"],
+    "level": 20,
+    "base": { "HP": 35, "Attack": 45, "Defense": 160, "Sp. Attack": 30, "Sp. Defense": 45, "Speed": 70 }
+  },
+  {
+    "name": { "english": "Steelix" },
+    "type": ["Steel", "Ground"],
+    "level": 42,
+    "base": { "HP": 75, "Attack": 85, "Defense": 200, "Sp. Attack": 55, "Sp. Defense": 65, "Speed": 30 }
+  },
+  {
+    "name": { "english": "Dragonite" },
+    "type": ["Dragon", "Flying"],
+    "level": 55,
+    "base": { "HP": 91, "Attack": 134, "Defense": 95, "Sp. Attack": 100, "Sp. Defense": 100, "Speed": 80 }
+  },
+
+  {
+    "name": { "english": "Mewtwo" },
+    "type": ["Psychic"],
+    "level": 70,
+    "base": { "HP": 106, "Attack": 110, "Defense": 90, "Sp. Attack": 154, "Sp. Defense": 90, "Speed": 130 }
+  }
+]
