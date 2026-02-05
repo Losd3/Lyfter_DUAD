@@ -1,0 +1,1674 @@
+[
+  {
+    "name": "Juan Carlos Pérez",
+    "average": 85.25
+  },
+  {
+    "name": "Luis Alberto Rodríguez",
+    "average": 77.25
+  },
+  {
+    "name": "Ana Sofía Morales",
+    "average": 88.5
+  },
+  {
+    "name": "Carlos Lopez",
+    "average": 80.75
+  },
+  {
+    "name": "Ana Rodriguez",
+    "average": 75.5
+  },
+  {
+    "name": "Luis Perez",
+    "average": 77.75
+  },
+  {
+    "name": "Ana Martinez",
+    "average": 71.75
+  },
+  {
+    "name": "Daniela Rodriguez",
+    "average": 79.5
+  },
+  {
+    "name": "Laura Ramirez",
+    "average": 86.25
+  },
+  {
+    "name": "Pedro Sanchez",
+    "average": 73.75
+  },
+  {
+    "name": "Luis Gomez",
+    "average": 79.0
+  },
+  {
+    "name": "Laura Martinez",
+    "average": 84.75
+  },
+  {
+    "name": "Miguel Rodriguez",
+    "average": 72.25
+  },
+  {
+    "name": "Miguel Sanchez",
+    "average": 72.5
+  },
+  {
+    "name": "Pedro Sanchez",
+    "average": 86.5
+  },
+  {
+    "name": "Sofia Hernandez",
+    "average": 83.75
+  },
+  {
+    "name": "Laura Sanchez",
+    "average": 90.5
+  },
+  {
+    "name": "Daniela Perez",
+    "average": 89.5
+  },
+  {
+    "name": "Miguel Gomez",
+    "average": 85.25
+  },
+  {
+    "name": "Ana Sanchez",
+    "average": 78.75
+  },
+  {
+    "name": "Sofia Sanchez",
+    "average": 87.75
+  },
+  {
+    "name": "Luis Perez",
+    "average": 76.0
+  },
+  {
+    "name": "Sofia Ramirez",
+    "average": 67.25
+  },
+  {
+    "name": "Sofia Gomez",
+    "average": 76.5
+  },
+  {
+    "name": "Juan Hernandez",
+    "average": 84.0
+  },
+  {
+    "name": "Daniela Martinez",
+    "average": 76.75
+  },
+  {
+    "name": "Miguel Martinez",
+    "average": 83.0
+  },
+  {
+    "name": "Miguel Lopez",
+    "average": 81.75
+  },
+  {
+    "name": "Maria Gomez",
+    "average": 80.0
+  },
+  {
+    "name": "Pedro Martinez",
+    "average": 83.0
+  },
+  {
+    "name": "Miguel Ramirez",
+    "average": 83.75
+  },
+  {
+    "name": "Ana Gomez",
+    "average": 77.0
+  },
+  {
+    "name": "Daniela Sanchez",
+    "average": 78.5
+  },
+  {
+    "name": "Pedro Perez",
+    "average": 86.0
+  },
+  {
+    "name": "Ana Perez",
+    "average": 83.5
+  },
+  {
+    "name": "Juan Gomez",
+    "average": 81.5
+  },
+  {
+    "name": "Pedro Lopez",
+    "average": 85.75
+  },
+  {
+    "name": "Laura Gomez",
+    "average": 79.25
+  },
+  {
+    "name": "Pedro Martinez",
+    "average": 72.75
+  },
+  {
+    "name": "Maria Sanchez",
+    "average": 79.5
+  },
+  {
+    "name": "Sofia Ramirez",
+    "average": 66.5
+  },
+  {
+    "name": "Pedro Rodriguez",
+    "average": 75.75
+  },
+  {
+    "name": "Luis Gomez",
+    "average": 77.75
+  },
+  {
+    "name": "Ana Lopez",
+    "average": 80.75
+  },
+  {
+    "name": "Sofia Hernandez",
+    "average": 87.75
+  },
+  {
+    "name": "Miguel Gomez",
+    "average": 68.0
+  },
+  {
+    "name": "Pedro Rodriguez",
+    "average": 82.25
+  },
+  {
+    "name": "Pedro Perez",
+    "average": 76.5
+  },
+  {
+    "name": "Juan Lopez",
+    "average": 79.0
+  },
+  {
+    "name": "Luis Perez",
+    "average": 81.75
+  },
+  {
+    "name": "Juan Ramirez",
+    "average": 90.0
+  },
+  {
+    "name": "Laura Hernandez",
+    "average": 77.0
+  },
+  {
+    "name": "Juan Perez",
+    "average": 84.0
+  },
+  {
+    "name": "Carlos Gomez",
+    "average": 74.5
+  },
+  {
+    "name": "Daniela Perez",
+    "average": 71.75
+  },
+  {
+    "name": "Luis Ramirez",
+    "average": 85.0
+  },
+  {
+    "name": "Luis Rodriguez",
+    "average": 85.75
+  },
+  {
+    "name": "Maria Gomez",
+    "average": 92.25
+  },
+  {
+    "name": "Carlos Rodriguez",
+    "average": 79.5
+  },
+  {
+    "name": "Maria Sanchez",
+    "average": 77.5
+  },
+  {
+    "name": "Ana Martinez",
+    "average": 80.5
+  },
+  {
+    "name": "Juan Lopez",
+    "average": 83.25
+  },
+  {
+    "name": "Ana Lopez",
+    "average": 78.75
+  },
+  {
+    "name": "Miguel Perez",
+    "average": 73.25
+  },
+  {
+    "name": "Daniela Gomez",
+    "average": 78.25
+  },
+  {
+    "name": "Maria Martinez",
+    "average": 88.5
+  },
+  {
+    "name": "Carlos Perez",
+    "average": 77.0
+  },
+  {
+    "name": "Sofia Hernandez",
+    "average": 89.75
+  },
+  {
+    "name": "Miguel Rodriguez",
+    "average": 81.0
+  },
+  {
+    "name": "Sofia Perez",
+    "average": 88.0
+  },
+  {
+    "name": "Ana Sanchez",
+    "average": 82.5
+  },
+  {
+    "name": "Pedro Gomez",
+    "average": 79.5
+  },
+  {
+    "name": "Ana Rodriguez",
+    "average": 80.25
+  },
+  {
+    "name": "Carlos Lopez",
+    "average": 83.0
+  },
+  {
+    "name": "Sofia Ramirez",
+    "average": 79.75
+  },
+  {
+    "name": "Miguel Sanchez",
+    "average": 69.75
+  },
+  {
+    "name": "Ana Sanchez",
+    "average": 71.5
+  },
+  {
+    "name": "Sofia Lopez",
+    "average": 78.25
+  },
+  {
+    "name": "Daniela Hernandez",
+    "average": 70.0
+  },
+  {
+    "name": "Juan Rodriguez",
+    "average": 75.75
+  },
+  {
+    "name": "Laura Ramirez",
+    "average": 82.75
+  },
+  {
+    "name": "Sofia Gomez",
+    "average": 78.5
+  },
+  {
+    "name": "Daniela Sanchez",
+    "average": 80.75
+  },
+  {
+    "name": "Pedro Rodriguez",
+    "average": 75.5
+  },
+  {
+    "name": "Laura Martinez",
+    "average": 75.5
+  },
+  {
+    "name": "Juan Gomez",
+    "average": 90.75
+  },
+  {
+    "name": "Carlos Rodriguez",
+    "average": 73.5
+  },
+  {
+    "name": "Sofia Hernandez",
+    "average": 78.5
+  },
+  {
+    "name": "Luis Lopez",
+    "average": 78.25
+  },
+  {
+    "name": "Luis Lopez",
+    "average": 89.5
+  },
+  {
+    "name": "Maria Perez",
+    "average": 77.5
+  },
+  {
+    "name": "Ana Hernandez",
+    "average": 93.0
+  },
+  {
+    "name": "Ana Gomez",
+    "average": 76.0
+  },
+  {
+    "name": "Juan Lopez",
+    "average": 87.5
+  },
+  {
+    "name": "Ana Lopez",
+    "average": 77.25
+  },
+  {
+    "name": "Pedro Gomez",
+    "average": 78.75
+  },
+  {
+    "name": "Maria Sanchez",
+    "average": 80.5
+  },
+  {
+    "name": "Maria Ramirez",
+    "average": 79.75
+  },
+  {
+    "name": "Maria Martinez",
+    "average": 80.25
+  },
+  {
+    "name": "Luis Ramirez",
+    "average": 67.25
+  },
+  {
+    "name": "Sofia Rodriguez",
+    "average": 72.5
+  },
+  {
+    "name": "Carlos Hernandez",
+    "average": 79.25
+  },
+  {
+    "name": "Laura Hernandez",
+    "average": 77.0
+  },
+  {
+    "name": "Carlos Rodriguez",
+    "average": 69.0
+  },
+  {
+    "name": "Carlos Ramirez",
+    "average": 91.25
+  },
+  {
+    "name": "Ana Perez",
+    "average": 72.5
+  },
+  {
+    "name": "Maria Gomez",
+    "average": 87.5
+  },
+  {
+    "name": "Juan Hernandez",
+    "average": 75.75
+  },
+  {
+    "name": "Daniela Sanchez",
+    "average": 95.0
+  },
+  {
+    "name": "Luis Sanchez",
+    "average": 81.75
+  },
+  {
+    "name": "Juan Rodriguez",
+    "average": 78.5
+  },
+  {
+    "name": "Luis Hernandez",
+    "average": 87.5
+  },
+  {
+    "name": "Pedro Martinez",
+    "average": 92.5
+  },
+  {
+    "name": "Daniela Perez",
+    "average": 78.75
+  },
+  {
+    "name": "Carlos Martinez",
+    "average": 86.75
+  },
+  {
+    "name": "Maria Rodriguez",
+    "average": 79.0
+  },
+  {
+    "name": "Miguel Lopez",
+    "average": 81.75
+  },
+  {
+    "name": "Juan Gomez",
+    "average": 79.0
+  },
+  {
+    "name": "Carlos Sanchez",
+    "average": 84.0
+  },
+  {
+    "name": "Miguel Rodriguez",
+    "average": 88.25
+  },
+  {
+    "name": "Miguel Gomez",
+    "average": 71.25
+  },
+  {
+    "name": "Maria Perez",
+    "average": 75.5
+  },
+  {
+    "name": "Luis Gomez",
+    "average": 86.25
+  },
+  {
+    "name": "Sofia Sanchez",
+    "average": 85.5
+  },
+  {
+    "name": "Ana Perez",
+    "average": 81.0
+  },
+  {
+    "name": "Pedro Sanchez",
+    "average": 77.5
+  },
+  {
+    "name": "Maria Martinez",
+    "average": 68.75
+  },
+  {
+    "name": "Sofia Rodriguez",
+    "average": 89.0
+  },
+  {
+    "name": "Maria Perez",
+    "average": 80.75
+  },
+  {
+    "name": "Pedro Lopez",
+    "average": 67.75
+  },
+  {
+    "name": "Sofia Ramirez",
+    "average": 83.75
+  },
+  {
+    "name": "Carlos Ramirez",
+    "average": 86.5
+  },
+  {
+    "name": "Maria Ramirez",
+    "average": 86.75
+  },
+  {
+    "name": "Ana Rodriguez",
+    "average": 83.0
+  },
+  {
+    "name": "Daniela Lopez",
+    "average": 82.25
+  },
+  {
+    "name": "Ana Martinez",
+    "average": 71.0
+  },
+  {
+    "name": "Carlos Ramirez",
+    "average": 86.75
+  },
+  {
+    "name": "Pedro Rodriguez",
+    "average": 89.25
+  },
+  {
+    "name": "Daniela Ramirez",
+    "average": 79.75
+  },
+  {
+    "name": "Carlos Rodriguez",
+    "average": 70.5
+  },
+  {
+    "name": "Juan Hernandez",
+    "average": 80.25
+  },
+  {
+    "name": "Ana Gomez",
+    "average": 91.5
+  },
+  {
+    "name": "Maria Perez",
+    "average": 70.75
+  },
+  {
+    "name": "Pedro Sanchez",
+    "average": 82.75
+  },
+  {
+    "name": "Ana Perez",
+    "average": 82.5
+  },
+  {
+    "name": "Daniela Hernandez",
+    "average": 84.0
+  },
+  {
+    "name": "Juan Hernandez",
+    "average": 85.5
+  },
+  {
+    "name": "Daniela Martinez",
+    "average": 84.0
+  },
+  {
+    "name": "Luis Sanchez",
+    "average": 87.25
+  },
+  {
+    "name": "Luis Sanchez",
+    "average": 83.5
+  },
+  {
+    "name": "Laura Gomez",
+    "average": 82.0
+  },
+  {
+    "name": "Miguel Martinez",
+    "average": 86.25
+  },
+  {
+    "name": "Carlos Rodriguez",
+    "average": 85.5
+  },
+  {
+    "name": "Sofia Rodriguez",
+    "average": 80.5
+  },
+  {
+    "name": "Pedro Perez",
+    "average": 78.5
+  },
+  {
+    "name": "Miguel Martinez",
+    "average": 63.25
+  },
+  {
+    "name": "Ana Martinez",
+    "average": 67.0
+  },
+  {
+    "name": "Maria Hernandez",
+    "average": 88.0
+  },
+  {
+    "name": "Miguel Hernandez",
+    "average": 84.0
+  },
+  {
+    "name": "Pedro Gomez",
+    "average": 66.75
+  },
+  {
+    "name": "Daniela Ramirez",
+    "average": 77.5
+  },
+  {
+    "name": "Miguel Perez",
+    "average": 85.75
+  },
+  {
+    "name": "Carlos Hernandez",
+    "average": 78.75
+  },
+  {
+    "name": "Miguel Hernandez",
+    "average": 78.5
+  },
+  {
+    "name": "Laura Lopez",
+    "average": 88.75
+  },
+  {
+    "name": "Juan Rodriguez",
+    "average": 76.25
+  },
+  {
+    "name": "Juan Ramirez",
+    "average": 84.0
+  },
+  {
+    "name": "Pedro Lopez",
+    "average": 79.25
+  },
+  {
+    "name": "Daniela Hernandez",
+    "average": 89.0
+  },
+  {
+    "name": "Maria Rodriguez",
+    "average": 78.0
+  },
+  {
+    "name": "Carlos Gomez",
+    "average": 92.75
+  },
+  {
+    "name": "Carlos Hernandez",
+    "average": 76.5
+  },
+  {
+    "name": "Juan Perez",
+    "average": 72.75
+  },
+  {
+    "name": "Pedro Lopez",
+    "average": 78.5
+  },
+  {
+    "name": "Carlos Hernandez",
+    "average": 75.75
+  },
+  {
+    "name": "Maria Rodriguez",
+    "average": 77.25
+  },
+  {
+    "name": "Laura Rodriguez",
+    "average": 81.0
+  },
+  {
+    "name": "Maria Hernandez",
+    "average": 89.0
+  },
+  {
+    "name": "Pedro Gomez",
+    "average": 77.0
+  },
+  {
+    "name": "Miguel Rodriguez",
+    "average": 79.25
+  },
+  {
+    "name": "Pedro Gomez",
+    "average": 73.25
+  },
+  {
+    "name": "Miguel Martinez",
+    "average": 82.25
+  },
+  {
+    "name": "Maria Ramirez",
+    "average": 77.25
+  },
+  {
+    "name": "Pedro Ramirez",
+    "average": 94.5
+  },
+  {
+    "name": "Laura Sanchez",
+    "average": 87.75
+  },
+  {
+    "name": "Laura Lopez",
+    "average": 81.5
+  },
+  {
+    "name": "Ana Sanchez",
+    "average": 85.25
+  },
+  {
+    "name": "Maria Hernandez",
+    "average": 76.5
+  },
+  {
+    "name": "Carlos Perez",
+    "average": 83.5
+  },
+  {
+    "name": "Laura Perez",
+    "average": 87.0
+  },
+  {
+    "name": "Luis Perez",
+    "average": 73.25
+  },
+  {
+    "name": "Laura Gomez",
+    "average": 79.75
+  },
+  {
+    "name": "Daniela Gomez",
+    "average": 80.25
+  },
+  {
+    "name": "Ana Gomez",
+    "average": 81.0
+  },
+  {
+    "name": "Laura Sanchez",
+    "average": 81.0
+  },
+  {
+    "name": "Carlos Hernandez",
+    "average": 75.75
+  },
+  {
+    "name": "Sofia Rodriguez",
+    "average": 75.0
+  },
+  {
+    "name": "Juan Ramirez",
+    "average": 85.75
+  },
+  {
+    "name": "Carlos Lopez",
+    "average": 86.75
+  },
+  {
+    "name": "Ana Hernandez",
+    "average": 86.25
+  },
+  {
+    "name": "Pedro Ramirez",
+    "average": 80.5
+  },
+  {
+    "name": "Luis Perez",
+    "average": 82.25
+  },
+  {
+    "name": "Luis Sanchez",
+    "average": 80.5
+  },
+  {
+    "name": "Juan Rodriguez",
+    "average": 72.0
+  },
+  {
+    "name": "Ana Ramirez",
+    "average": 83.5
+  },
+  {
+    "name": "Laura Perez",
+    "average": 78.5
+  },
+  {
+    "name": "Daniela Perez",
+    "average": 66.75
+  },
+  {
+    "name": "Maria Martinez",
+    "average": 89.25
+  },
+  {
+    "name": "Carlos Lopez",
+    "average": 84.25
+  },
+  {
+    "name": "Daniela Rodriguez",
+    "average": 87.75
+  },
+  {
+    "name": "Miguel Hernandez",
+    "average": 82.75
+  },
+  {
+    "name": "Pedro Rodriguez",
+    "average": 82.75
+  },
+  {
+    "name": "Luis Lopez",
+    "average": 70.25
+  },
+  {
+    "name": "Juan Rodriguez",
+    "average": 72.25
+  },
+  {
+    "name": "Laura Lopez",
+    "average": 82.25
+  },
+  {
+    "name": "Ana Hernandez",
+    "average": 86.0
+  },
+  {
+    "name": "Sofia Sanchez",
+    "average": 68.5
+  },
+  {
+    "name": "Sofia Rodriguez",
+    "average": 73.75
+  },
+  {
+    "name": "Maria Perez",
+    "average": 78.25
+  },
+  {
+    "name": "Sofia Lopez",
+    "average": 77.5
+  },
+  {
+    "name": "Ana Ramirez",
+    "average": 78.5
+  },
+  {
+    "name": "Ana Gomez",
+    "average": 70.0
+  },
+  {
+    "name": "Laura Perez",
+    "average": 84.75
+  },
+  {
+    "name": "Pedro Hernandez",
+    "average": 75.0
+  },
+  {
+    "name": "Juan Lopez",
+    "average": 80.5
+  },
+  {
+    "name": "Sofia Sanchez",
+    "average": 84.75
+  },
+  {
+    "name": "Pedro Hernandez",
+    "average": 75.25
+  },
+  {
+    "name": "Sofia Hernandez",
+    "average": 73.25
+  },
+  {
+    "name": "Ana Sanchez",
+    "average": 76.25
+  },
+  {
+    "name": "Ana Rodriguez",
+    "average": 88.25
+  },
+  {
+    "name": "Miguel Lopez",
+    "average": 79.5
+  },
+  {
+    "name": "Miguel Ramirez",
+    "average": 77.0
+  },
+  {
+    "name": "Daniela Perez",
+    "average": 79.0
+  },
+  {
+    "name": "Juan Martinez",
+    "average": 76.75
+  },
+  {
+    "name": "Miguel Sanchez",
+    "average": 81.0
+  },
+  {
+    "name": "Pedro Rodriguez",
+    "average": 83.25
+  },
+  {
+    "name": "Pedro Rodriguez",
+    "average": 82.75
+  },
+  {
+    "name": "Laura Martinez",
+    "average": 89.0
+  },
+  {
+    "name": "Pedro Ramirez",
+    "average": 87.25
+  },
+  {
+    "name": "Miguel Martinez",
+    "average": 75.75
+  },
+  {
+    "name": "Pedro Martinez",
+    "average": 74.25
+  },
+  {
+    "name": "Daniela Hernandez",
+    "average": 75.5
+  },
+  {
+    "name": "Juan Martinez",
+    "average": 73.75
+  },
+  {
+    "name": "Carlos Rodriguez",
+    "average": 77.5
+  },
+  {
+    "name": "Pedro Rodriguez",
+    "average": 84.0
+  },
+  {
+    "name": "Pedro Perez",
+    "average": 83.75
+  },
+  {
+    "name": "Daniela Ramirez",
+    "average": 80.25
+  },
+  {
+    "name": "Juan Lopez",
+    "average": 75.75
+  },
+  {
+    "name": "Daniela Rodriguez",
+    "average": 85.75
+  },
+  {
+    "name": "Daniela Hernandez",
+    "average": 79.5
+  },
+  {
+    "name": "Juan Sanchez",
+    "average": 82.25
+  },
+  {
+    "name": "Carlos Martinez",
+    "average": 80.25
+  },
+  {
+    "name": "Carlos Rodriguez",
+    "average": 77.5
+  },
+  {
+    "name": "Carlos Sanchez",
+    "average": 85.75
+  },
+  {
+    "name": "Daniela Perez",
+    "average": 76.5
+  },
+  {
+    "name": "Sofia Sanchez",
+    "average": 85.25
+  },
+  {
+    "name": "Laura Hernandez",
+    "average": 76.75
+  },
+  {
+    "name": "Sofia Gomez",
+    "average": 76.5
+  },
+  {
+    "name": "Luis Gomez",
+    "average": 71.25
+  },
+  {
+    "name": "Ana Gomez",
+    "average": 90.0
+  },
+  {
+    "name": "Maria Gomez",
+    "average": 86.25
+  },
+  {
+    "name": "Ana Rodriguez",
+    "average": 76.25
+  },
+  {
+    "name": "Pedro Ramirez",
+    "average": 87.0
+  },
+  {
+    "name": "Luis Lopez",
+    "average": 70.5
+  },
+  {
+    "name": "Miguel Lopez",
+    "average": 74.5
+  },
+  {
+    "name": "Luis Perez",
+    "average": 70.25
+  },
+  {
+    "name": "Maria Lopez",
+    "average": 79.75
+  },
+  {
+    "name": "Daniela Sanchez",
+    "average": 72.5
+  },
+  {
+    "name": "Daniela Rodriguez",
+    "average": 83.0
+  },
+  {
+    "name": "Laura Hernandez",
+    "average": 85.0
+  },
+  {
+    "name": "Carlos Ramirez",
+    "average": 85.5
+  },
+  {
+    "name": "Miguel Ramirez",
+    "average": 75.25
+  },
+  {
+    "name": "Laura Rodriguez",
+    "average": 82.25
+  },
+  {
+    "name": "Sofia Ramirez",
+    "average": 77.5
+  },
+  {
+    "name": "Sofia Perez",
+    "average": 78.75
+  },
+  {
+    "name": "Maria Martinez",
+    "average": 78.0
+  },
+  {
+    "name": "Sofia Martinez",
+    "average": 91.25
+  },
+  {
+    "name": "Daniela Gomez",
+    "average": 78.25
+  },
+  {
+    "name": "Pedro Lopez",
+    "average": 78.5
+  },
+  {
+    "name": "Miguel Hernandez",
+    "average": 87.5
+  },
+  {
+    "name": "Pedro Rodriguez",
+    "average": 75.25
+  },
+  {
+    "name": "Miguel Ramirez",
+    "average": 72.5
+  },
+  {
+    "name": "Maria Sanchez",
+    "average": 81.25
+  },
+  {
+    "name": "Ana Lopez",
+    "average": 74.75
+  },
+  {
+    "name": "Miguel Perez",
+    "average": 89.25
+  },
+  {
+    "name": "Luis Gomez",
+    "average": 73.75
+  },
+  {
+    "name": "Sofia Gomez",
+    "average": 91.0
+  },
+  {
+    "name": "Luis Rodriguez",
+    "average": 74.5
+  },
+  {
+    "name": "Luis Sanchez",
+    "average": 78.25
+  },
+  {
+    "name": "Miguel Rodriguez",
+    "average": 79.75
+  },
+  {
+    "name": "Luis Rodriguez",
+    "average": 77.25
+  },
+  {
+    "name": "Miguel Gomez",
+    "average": 83.0
+  },
+  {
+    "name": "Carlos Hernandez",
+    "average": 73.25
+  },
+  {
+    "name": "Daniela Perez",
+    "average": 91.25
+  },
+  {
+    "name": "Pedro Lopez",
+    "average": 83.75
+  },
+  {
+    "name": "Laura Perez",
+    "average": 82.75
+  },
+  {
+    "name": "Laura Hernandez",
+    "average": 84.0
+  },
+  {
+    "name": "Sofia Perez",
+    "average": 77.5
+  },
+  {
+    "name": "Daniela Gomez",
+    "average": 85.5
+  },
+  {
+    "name": "Luis Martinez",
+    "average": 70.25
+  },
+  {
+    "name": "Sofia Perez",
+    "average": 74.5
+  },
+  {
+    "name": "Sofia Martinez",
+    "average": 85.5
+  },
+  {
+    "name": "Luis Ramirez",
+    "average": 74.0
+  },
+  {
+    "name": "Laura Hernandez",
+    "average": 71.25
+  },
+  {
+    "name": "Maria Sanchez",
+    "average": 76.25
+  },
+  {
+    "name": "Pedro Ramirez",
+    "average": 73.5
+  },
+  {
+    "name": "Sofia Rodriguez",
+    "average": 71.0
+  },
+  {
+    "name": "Juan Ramirez",
+    "average": 91.5
+  },
+  {
+    "name": "Ana Rodriguez",
+    "average": 73.75
+  },
+  {
+    "name": "Luis Ramirez",
+    "average": 82.5
+  },
+  {
+    "name": "Sofia Hernandez",
+    "average": 80.5
+  },
+  {
+    "name": "Juan Sanchez",
+    "average": 75.5
+  },
+  {
+    "name": "Juan Sanchez",
+    "average": 82.5
+  },
+  {
+    "name": "Ana Hernandez",
+    "average": 77.5
+  },
+  {
+    "name": "Pedro Hernandez",
+    "average": 72.75
+  },
+  {
+    "name": "Maria Lopez",
+    "average": 87.25
+  },
+  {
+    "name": "Carlos Gomez",
+    "average": 80.5
+  },
+  {
+    "name": "Carlos Perez",
+    "average": 77.0
+  },
+  {
+    "name": "Carlos Perez",
+    "average": 74.5
+  },
+  {
+    "name": "Maria Ramirez",
+    "average": 79.5
+  },
+  {
+    "name": "Luis Lopez",
+    "average": 90.5
+  },
+  {
+    "name": "Maria Sanchez",
+    "average": 83.5
+  },
+  {
+    "name": "Daniela Lopez",
+    "average": 77.25
+  },
+  {
+    "name": "Laura Ramirez",
+    "average": 82.25
+  },
+  {
+    "name": "Daniela Rodriguez",
+    "average": 81.75
+  },
+  {
+    "name": "Miguel Perez",
+    "average": 90.75
+  },
+  {
+    "name": "Maria Sanchez",
+    "average": 83.75
+  },
+  {
+    "name": "Laura Lopez",
+    "average": 83.5
+  },
+  {
+    "name": "Luis Sanchez",
+    "average": 70.25
+  },
+  {
+    "name": "Juan Martinez",
+    "average": 82.25
+  },
+  {
+    "name": "Carlos Perez",
+    "average": 69.5
+  },
+  {
+    "name": "Maria Martinez",
+    "average": 81.0
+  },
+  {
+    "name": "Laura Sanchez",
+    "average": 90.25
+  },
+  {
+    "name": "Luis Martinez",
+    "average": 81.25
+  },
+  {
+    "name": "Pedro Hernandez",
+    "average": 84.0
+  },
+  {
+    "name": "Luis Perez",
+    "average": 71.0
+  },
+  {
+    "name": "Luis Martinez",
+    "average": 76.5
+  },
+  {
+    "name": "Miguel Ramirez",
+    "average": 82.75
+  },
+  {
+    "name": "Sofia Martinez",
+    "average": 77.75
+  },
+  {
+    "name": "Daniela Lopez",
+    "average": 81.0
+  },
+  {
+    "name": "Luis Ramirez",
+    "average": 80.25
+  },
+  {
+    "name": "Ana Lopez",
+    "average": 82.75
+  },
+  {
+    "name": "Juan Sanchez",
+    "average": 77.0
+  },
+  {
+    "name": "Maria Ramirez",
+    "average": 83.5
+  },
+  {
+    "name": "Carlos Martinez",
+    "average": 72.0
+  },
+  {
+    "name": "Laura Perez",
+    "average": 86.0
+  },
+  {
+    "name": "Luis Gomez",
+    "average": 79.75
+  },
+  {
+    "name": "Laura Perez",
+    "average": 93.0
+  },
+  {
+    "name": "Daniela Ramirez",
+    "average": 77.75
+  },
+  {
+    "name": "Juan Ramirez",
+    "average": 75.75
+  },
+  {
+    "name": "Miguel Sanchez",
+    "average": 83.75
+  },
+  {
+    "name": "Maria Lopez",
+    "average": 85.5
+  },
+  {
+    "name": "Sofia Sanchez",
+    "average": 75.25
+  },
+  {
+    "name": "Daniela Hernandez",
+    "average": 94.0
+  },
+  {
+    "name": "Daniela Hernandez",
+    "average": 72.5
+  },
+  {
+    "name": "Sofia Rodriguez",
+    "average": 80.75
+  },
+  {
+    "name": "Carlos Martinez",
+    "average": 92.25
+  },
+  {
+    "name": "Sofia Perez",
+    "average": 91.5
+  },
+  {
+    "name": "Carlos Hernandez",
+    "average": 73.0
+  },
+  {
+    "name": "Miguel Sanchez",
+    "average": 79.25
+  },
+  {
+    "name": "Carlos Ramirez",
+    "average": 75.25
+  },
+  {
+    "name": "Laura Ramirez",
+    "average": 84.25
+  },
+  {
+    "name": "Daniela Martinez",
+    "average": 81.0
+  },
+  {
+    "name": "Laura Perez",
+    "average": 91.75
+  },
+  {
+    "name": "Ana Gomez",
+    "average": 81.0
+  },
+  {
+    "name": "Laura Hernandez",
+    "average": 77.75
+  },
+  {
+    "name": "Luis Ramirez",
+    "average": 83.5
+  },
+  {
+    "name": "Miguel Ramirez",
+    "average": 81.5
+  },
+  {
+    "name": "Maria Ramirez",
+    "average": 73.25
+  },
+  {
+    "name": "Sofia Gomez",
+    "average": 79.5
+  },
+  {
+    "name": "Carlos Lopez",
+    "average": 64.75
+  },
+  {
+    "name": "Pedro Martinez",
+    "average": 79.5
+  },
+  {
+    "name": "Luis Martinez",
+    "average": 80.5
+  },
+  {
+    "name": "Maria Lopez",
+    "average": 69.0
+  },
+  {
+    "name": "Luis Hernandez",
+    "average": 85.75
+  },
+  {
+    "name": "Daniela Perez",
+    "average": 76.25
+  },
+  {
+    "name": "Pedro Martinez",
+    "average": 81.25
+  },
+  {
+    "name": "Sofia Lopez",
+    "average": 79.0
+  },
+  {
+    "name": "Juan Sanchez",
+    "average": 89.0
+  },
+  {
+    "name": "Maria Sanchez",
+    "average": 85.0
+  },
+  {
+    "name": "Juan Rodriguez",
+    "average": 91.5
+  },
+  {
+    "name": "Carlos Sanchez",
+    "average": 82.75
+  },
+  {
+    "name": "Carlos Ramirez",
+    "average": 85.0
+  },
+  {
+    "name": "Pedro Gomez",
+    "average": 73.5
+  },
+  {
+    "name": "Luis Rodriguez",
+    "average": 76.5
+  },
+  {
+    "name": "Carlos Hernandez",
+    "average": 86.25
+  },
+  {
+    "name": "Maria Martinez",
+    "average": 79.75
+  },
+  {
+    "name": "Luis Martinez",
+    "average": 81.25
+  },
+  {
+    "name": "Sofia Rodriguez",
+    "average": 89.75
+  },
+  {
+    "name": "Juan Perez",
+    "average": 84.0
+  },
+  {
+    "name": "Daniela Perez",
+    "average": 85.0
+  },
+  {
+    "name": "Carlos Lopez",
+    "average": 80.25
+  },
+  {
+    "name": "Ana Rodriguez",
+    "average": 77.75
+  },
+  {
+    "name": "Maria Perez",
+    "average": 73.25
+  },
+  {
+    "name": "Miguel Lopez",
+    "average": 85.0
+  },
+  {
+    "name": "Laura Hernandez",
+    "average": 67.25
+  },
+  {
+    "name": "Daniela Perez",
+    "average": 82.5
+  },
+  {
+    "name": "Miguel Martinez",
+    "average": 87.0
+  },
+  {
+    "name": "Luis Rodriguez",
+    "average": 81.0
+  },
+  {
+    "name": "Maria Martinez",
+    "average": 77.25
+  },
+  {
+    "name": "Ana Gomez",
+    "average": 85.75
+  },
+  {
+    "name": "Sofia Martinez",
+    "average": 86.75
+  },
+  {
+    "name": "Luis Lopez",
+    "average": 84.25
+  },
+  {
+    "name": "Sofia Sanchez",
+    "average": 84.25
+  },
+  {
+    "name": "Sofia Rodriguez",
+    "average": 76.75
+  },
+  {
+    "name": "Maria Hernandez",
+    "average": 79.0
+  },
+  {
+    "name": "Sofia Martinez",
+    "average": 88.75
+  },
+  {
+    "name": "Laura Rodriguez",
+    "average": 75.75
+  },
+  {
+    "name": "Laura Perez",
+    "average": 74.0
+  },
+  {
+    "name": "Laura Hernandez",
+    "average": 85.0
+  },
+  {
+    "name": "Pedro Sanchez",
+    "average": 85.75
+  },
+  {
+    "name": "Carlos Lopez",
+    "average": 85.5
+  },
+  {
+    "name": "Juan Lopez",
+    "average": 83.5
+  },
+  {
+    "name": "Maria Martinez",
+    "average": 72.75
+  },
+  {
+    "name": "Juan Martinez",
+    "average": 93.5
+  },
+  {
+    "name": "Daniela Perez",
+    "average": 81.75
+  },
+  {
+    "name": "Luis Hernandez",
+    "average": 81.0
+  },
+  {
+    "name": "David Diaz ",
+    "average": 98.25
+  }
+]
