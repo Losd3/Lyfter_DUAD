@@ -1,0 +1,4182 @@
+[
+  {
+    "full_name": "Juan Carlos Pérez",
+    "group": "7A",
+    "subjects": {
+      "spanish": 85,
+      "english": 90,
+      "social_studies": 78,
+      "science": 88
+    }
+  },
+  {
+    "full_name": "Luis Alberto Rodríguez",
+    "group": "7A",
+    "subjects": {
+      "spanish": 76,
+      "english": 80,
+      "social_studies": 74,
+      "science": 79
+    }
+  },
+  {
+    "full_name": "Ana Sofía Morales",
+    "group": "7C",
+    "subjects": {
+      "spanish": 88,
+      "english": 91,
+      "social_studies": 85,
+      "science": 90
+    }
+  },
+  {
+    "full_name": "Carlos Lopez",
+    "group": "8A",
+    "subjects": {
+      "spanish": 95,
+      "english": 66,
+      "social_studies": 80,
+      "science": 82
+    }
+  },
+  {
+    "full_name": "Ana Rodriguez",
+    "group": "10A",
+    "subjects": {
+      "spanish": 77,
+      "english": 64,
+      "social_studies": 75,
+      "science": 86
+    }
+  },
+  {
+    "full_name": "Luis Perez",
+    "group": "9B",
+    "subjects": {
+      "spanish": 88,
+      "english": 71,
+      "social_studies": 76,
+      "science": 76
+    }
+  },
+  {
+    "full_name": "Ana Martinez",
+    "group": "10C",
+    "subjects": {
+      "spanish": 62,
+      "english": 67,
+      "social_studies": 62,
+      "science": 96
+    }
+  },
+  {
+    "full_name": "Daniela Rodriguez",
+    "group": "11A",
+    "subjects": {
+      "spanish": 73,
+      "english": 87,
+      "social_studies": 72,
+      "science": 86
+    }
+  },
+  {
+    "full_name": "Laura Ramirez",
+    "group": "11C",
+    "subjects": {
+      "spanish": 86,
+      "english": 88,
+      "social_studies": 75,
+      "science": 96
+    }
+  },
+  {
+    "full_name": "Pedro Sanchez",
+    "group": "10A",
+    "subjects": {
+      "spanish": 71,
+      "english": 81,
+      "social_studies": 80,
+      "science": 63
+    }
+  },
+  {
+    "full_name": "Luis Gomez",
+    "group": "10B",
+    "subjects": {
+      "spanish": 100,
+      "english": 80,
+      "social_studies": 71,
+      "science": 65
+    }
+  },
+  {
+    "full_name": "Laura Martinez",
+    "group": "11A",
+    "subjects": {
+      "spanish": 82,
+      "english": 93,
+      "social_studies": 70,
+      "science": 94
+    }
+  },
+  {
+    "full_name": "Miguel Rodriguez",
+    "group": "9C",
+    "subjects": {
+      "spanish": 63,
+      "english": 67,
+      "social_studies": 70,
+      "science": 89
+    }
+  },
+  {
+    "full_name": "Miguel Sanchez",
+    "group": "10C",
+    "subjects": {
+      "spanish": 87,
+      "english": 60,
+      "social_studies": 82,
+      "science": 61
+    }
+  },
+  {
+    "full_name": "Pedro Sanchez",
+    "group": "10B",
+    "subjects": {
+      "spanish": 97,
+      "english": 81,
+      "social_studies": 81,
+      "science": 87
+    }
+  },
+  {
+    "full_name": "Sofia Hernandez",
+    "group": "10B",
+    "subjects": {
+      "spanish": 93,
+      "english": 80,
+      "social_studies": 79,
+      "science": 83
+    }
+  },
+  {
+    "full_name": "Laura Sanchez",
+    "group": "8B",
+    "subjects": {
+      "spanish": 98,
+      "english": 86,
+      "social_studies": 81,
+      "science": 97
+    }
+  },
+  {
+    "full_name": "Daniela Perez",
+    "group": "11C",
+    "subjects": {
+      "spanish": 87,
+      "english": 97,
+      "social_studies": 75,
+      "science": 99
+    }
+  },
+  {
+    "full_name": "Miguel Gomez",
+    "group": "10A",
+    "subjects": {
+      "spanish": 100,
+      "english": 87,
+      "social_studies": 84,
+      "science": 70
+    }
+  },
+  {
+    "full_name": "Ana Sanchez",
+    "group": "10A",
+    "subjects": {
+      "spanish": 95,
+      "english": 71,
+      "social_studies": 73,
+      "science": 76
+    }
+  },
+  {
+    "full_name": "Sofia Sanchez",
+    "group": "8B",
+    "subjects": {
+      "spanish": 96,
+      "english": 70,
+      "social_studies": 99,
+      "science": 86
+    }
+  },
+  {
+    "full_name": "Luis Perez",
+    "group": "10C",
+    "subjects": {
+      "spanish": 86,
+      "english": 80,
+      "social_studies": 60,
+      "science": 78
+    }
+  },
+  {
+    "full_name": "Sofia Ramirez",
+    "group": "7B",
+    "subjects": {
+      "spanish": 70,
+      "english": 62,
+      "social_studies": 72,
+      "science": 65
+    }
+  },
+  {
+    "full_name": "Sofia Gomez",
+    "group": "9B",
+    "subjects": {
+      "spanish": 61,
+      "english": 78,
+      "social_studies": 75,
+      "science": 92
+    }
+  },
+  {
+    "full_name": "Juan Hernandez",
+    "group": "7A",
+    "subjects": {
+      "spanish": 96,
+      "english": 73,
+      "social_studies": 77,
+      "science": 90
+    }
+  },
+  {
+    "full_name": "Daniela Martinez",
+    "group": "8B",
+    "subjects": {
+      "spanish": 68,
+      "english": 74,
+      "social_studies": 93,
+      "science": 72
+    }
+  },
+  {
+    "full_name": "Miguel Martinez",
+    "group": "8C",
+    "subjects": {
+      "spanish": 73,
+      "english": 72,
+      "social_studies": 93,
+      "science": 94
+    }
+  },
+  {
+    "full_name": "Miguel Lopez",
+    "group": "11C",
+    "subjects": {
+      "spanish": 92,
+      "english": 71,
+      "social_studies": 85,
+      "science": 79
+    }
+  },
+  {
+    "full_name": "Maria Gomez",
+    "group": "9B",
+    "subjects": {
+      "spanish": 98,
+      "english": 70,
+      "social_studies": 65,
+      "science": 87
+    }
+  },
+  {
+    "full_name": "Pedro Martinez",
+    "group": "9C",
+    "subjects": {
+      "spanish": 83,
+      "english": 89,
+      "social_studies": 70,
+      "science": 90
+    }
+  },
+  {
+    "full_name": "Miguel Ramirez",
+    "group": "8A",
+    "subjects": {
+      "spanish": 84,
+      "english": 91,
+      "social_studies": 81,
+      "science": 79
+    }
+  },
+  {
+    "full_name": "Ana Gomez",
+    "group": "8A",
+    "subjects": {
+      "spanish": 72,
+      "english": 80,
+      "social_studies": 72,
+      "science": 84
+    }
+  },
+  {
+    "full_name": "Daniela Sanchez",
+    "group": "9C",
+    "subjects": {
+      "spanish": 79,
+      "english": 87,
+      "social_studies": 73,
+      "science": 75
+    }
+  },
+  {
+    "full_name": "Pedro Perez",
+    "group": "11B",
+    "subjects": {
+      "spanish": 84,
+      "english": 75,
+      "social_studies": 97,
+      "science": 88
+    }
+  },
+  {
+    "full_name": "Ana Perez",
+    "group": "9C",
+    "subjects": {
+      "spanish": 76,
+      "english": 89,
+      "social_studies": 99,
+      "science": 70
+    }
+  },
+  {
+    "full_name": "Juan Gomez",
+    "group": "10A",
+    "subjects": {
+      "spanish": 99,
+      "english": 92,
+      "social_studies": 65,
+      "science": 70
+    }
+  },
+  {
+    "full_name": "Pedro Lopez",
+    "group": "11A",
+    "subjects": {
+      "spanish": 69,
+      "english": 81,
+      "social_studies": 100,
+      "science": 93
+    }
+  },
+  {
+    "full_name": "Laura Gomez",
+    "group": "8A",
+    "subjects": {
+      "spanish": 99,
+      "english": 80,
+      "social_studies": 73,
+      "science": 65
+    }
+  },
+  {
+    "full_name": "Pedro Martinez",
+    "group": "10B",
+    "subjects": {
+      "spanish": 97,
+      "english": 66,
+      "social_studies": 61,
+      "science": 67
+    }
+  },
+  {
+    "full_name": "Maria Sanchez",
+    "group": "11C",
+    "subjects": {
+      "spanish": 91,
+      "english": 83,
+      "social_studies": 65,
+      "science": 79
+    }
+  },
+  {
+    "full_name": "Sofia Ramirez",
+    "group": "11C",
+    "subjects": {
+      "spanish": 65,
+      "english": 64,
+      "social_studies": 68,
+      "science": 69
+    }
+  },
+  {
+    "full_name": "Pedro Rodriguez",
+    "group": "7B",
+    "subjects": {
+      "spanish": 74,
+      "english": 65,
+      "social_studies": 94,
+      "science": 70
+    }
+  },
+  {
+    "full_name": "Luis Gomez",
+    "group": "8C",
+    "subjects": {
+      "spanish": 93,
+      "english": 76,
+      "social_studies": 73,
+      "science": 69
+    }
+  },
+  {
+    "full_name": "Ana Lopez",
+    "group": "10C",
+    "subjects": {
+      "spanish": 64,
+      "english": 95,
+      "social_studies": 91,
+      "science": 73
+    }
+  },
+  {
+    "full_name": "Sofia Hernandez",
+    "group": "8B",
+    "subjects": {
+      "spanish": 99,
+      "english": 84,
+      "social_studies": 93,
+      "science": 75
+    }
+  },
+  {
+    "full_name": "Miguel Gomez",
+    "group": "8A",
+    "subjects": {
+      "spanish": 69,
+      "english": 74,
+      "social_studies": 64,
+      "science": 65
+    }
+  },
+  {
+    "full_name": "Pedro Rodriguez",
+    "group": "10C",
+    "subjects": {
+      "spanish": 98,
+      "english": 78,
+      "social_studies": 85,
+      "science": 68
+    }
+  },
+  {
+    "full_name": "Pedro Perez",
+    "group": "7C",
+    "subjects": {
+      "spanish": 69,
+      "english": 72,
+      "social_studies": 85,
+      "science": 80
+    }
+  },
+  {
+    "full_name": "Juan Lopez",
+    "group": "11A",
+    "subjects": {
+      "spanish": 98,
+      "english": 65,
+      "social_studies": 75,
+      "science": 78
+    }
+  },
+  {
+    "full_name": "Luis Perez",
+    "group": "9C",
+    "subjects": {
+      "spanish": 96,
+      "english": 73,
+      "social_studies": 92,
+      "science": 66
+    }
+  },
+  {
+    "full_name": "Juan Ramirez",
+    "group": "10B",
+    "subjects": {
+      "spanish": 98,
+      "english": 93,
+      "social_studies": 86,
+      "science": 83
+    }
+  },
+  {
+    "full_name": "Laura Hernandez",
+    "group": "9B",
+    "subjects": {
+      "spanish": 67,
+      "english": 85,
+      "social_studies": 82,
+      "science": 74
+    }
+  },
+  {
+    "full_name": "Juan Perez",
+    "group": "10A",
+    "subjects": {
+      "spanish": 100,
+      "english": 100,
+      "social_studies": 71,
+      "science": 65
+    }
+  },
+  {
+    "full_name": "Carlos Gomez",
+    "group": "9A",
+    "subjects": {
+      "spanish": 95,
+      "english": 60,
+      "social_studies": 74,
+      "science": 69
+    }
+  },
+  {
+    "full_name": "Daniela Perez",
+    "group": "10A",
+    "subjects": {
+      "spanish": 70,
+      "english": 84,
+      "social_studies": 69,
+      "science": 64
+    }
+  },
+  {
+    "full_name": "Luis Ramirez",
+    "group": "9B",
+    "subjects": {
+      "spanish": 95,
+      "english": 95,
+      "social_studies": 73,
+      "science": 77
+    }
+  },
+  {
+    "full_name": "Luis Rodriguez",
+    "group": "8B",
+    "subjects": {
+      "spanish": 98,
+      "english": 90,
+      "social_studies": 90,
+      "science": 65
+    }
+  },
+  {
+    "full_name": "Maria Gomez",
+    "group": "11B",
+    "subjects": {
+      "spanish": 90,
+      "english": 83,
+      "social_studies": 98,
+      "science": 98
+    }
+  },
+  {
+    "full_name": "Carlos Rodriguez",
+    "group": "8B",
+    "subjects": {
+      "spanish": 85,
+      "english": 63,
+      "social_studies": 79,
+      "science": 91
+    }
+  },
+  {
+    "full_name": "Maria Sanchez",
+    "group": "9A",
+    "subjects": {
+      "spanish": 66,
+      "english": 96,
+      "social_studies": 74,
+      "science": 74
+    }
+  },
+  {
+    "full_name": "Ana Martinez",
+    "group": "7A",
+    "subjects": {
+      "spanish": 95,
+      "english": 85,
+      "social_studies": 71,
+      "science": 71
+    }
+  },
+  {
+    "full_name": "Juan Lopez",
+    "group": "7C",
+    "subjects": {
+      "spanish": 92,
+      "english": 63,
+      "social_studies": 83,
+      "science": 95
+    }
+  },
+  {
+    "full_name": "Ana Lopez",
+    "group": "8A",
+    "subjects": {
+      "spanish": 88,
+      "english": 80,
+      "social_studies": 83,
+      "science": 64
+    }
+  },
+  {
+    "full_name": "Miguel Perez",
+    "group": "9C",
+    "subjects": {
+      "spanish": 74,
+      "english": 64,
+      "social_studies": 82,
+      "science": 73
+    }
+  },
+  {
+    "full_name": "Daniela Gomez",
+    "group": "7A",
+    "subjects": {
+      "spanish": 81,
+      "english": 78,
+      "social_studies": 87,
+      "science": 67
+    }
+  },
+  {
+    "full_name": "Maria Martinez",
+    "group": "10B",
+    "subjects": {
+      "spanish": 90,
+      "english": 80,
+      "social_studies": 86,
+      "science": 98
+    }
+  },
+  {
+    "full_name": "Carlos Perez",
+    "group": "11A",
+    "subjects": {
+      "spanish": 80,
+      "english": 65,
+      "social_studies": 92,
+      "science": 71
+    }
+  },
+  {
+    "full_name": "Sofia Hernandez",
+    "group": "7A",
+    "subjects": {
+      "spanish": 99,
+      "english": 78,
+      "social_studies": 90,
+      "science": 92
+    }
+  },
+  {
+    "full_name": "Miguel Rodriguez",
+    "group": "7A",
+    "subjects": {
+      "spanish": 62,
+      "english": 83,
+      "social_studies": 95,
+      "science": 84
+    }
+  },
+  {
+    "full_name": "Sofia Perez",
+    "group": "11B",
+    "subjects": {
+      "spanish": 83,
+      "english": 90,
+      "social_studies": 82,
+      "science": 97
+    }
+  },
+  {
+    "full_name": "Ana Sanchez",
+    "group": "10B",
+    "subjects": {
+      "spanish": 95,
+      "english": 87,
+      "social_studies": 63,
+      "science": 85
+    }
+  },
+  {
+    "full_name": "Pedro Gomez",
+    "group": "7A",
+    "subjects": {
+      "spanish": 67,
+      "english": 85,
+      "social_studies": 93,
+      "science": 73
+    }
+  },
+  {
+    "full_name": "Ana Rodriguez",
+    "group": "8B",
+    "subjects": {
+      "spanish": 85,
+      "english": 91,
+      "social_studies": 83,
+      "science": 62
+    }
+  },
+  {
+    "full_name": "Carlos Lopez",
+    "group": "9C",
+    "subjects": {
+      "spanish": 63,
+      "english": 80,
+      "social_studies": 100,
+      "science": 89
+    }
+  },
+  {
+    "full_name": "Sofia Ramirez",
+    "group": "9B",
+    "subjects": {
+      "spanish": 70,
+      "english": 77,
+      "social_studies": 78,
+      "science": 94
+    }
+  },
+  {
+    "full_name": "Miguel Sanchez",
+    "group": "8A",
+    "subjects": {
+      "spanish": 84,
+      "english": 63,
+      "social_studies": 63,
+      "science": 69
+    }
+  },
+  {
+    "full_name": "Ana Sanchez",
+    "group": "7A",
+    "subjects": {
+      "spanish": 74,
+      "english": 82,
+      "social_studies": 67,
+      "science": 63
+    }
+  },
+  {
+    "full_name": "Sofia Lopez",
+    "group": "9A",
+    "subjects": {
+      "spanish": 88,
+      "english": 88,
+      "social_studies": 68,
+      "science": 69
+    }
+  },
+  {
+    "full_name": "Daniela Hernandez",
+    "group": "7A",
+    "subjects": {
+      "spanish": 61,
+      "english": 76,
+      "social_studies": 70,
+      "science": 73
+    }
+  },
+  {
+    "full_name": "Juan Rodriguez",
+    "group": "11B",
+    "subjects": {
+      "spanish": 74,
+      "english": 78,
+      "social_studies": 72,
+      "science": 79
+    }
+  },
+  {
+    "full_name": "Laura Ramirez",
+    "group": "7B",
+    "subjects": {
+      "spanish": 95,
+      "english": 78,
+      "social_studies": 96,
+      "science": 62
+    }
+  },
+  {
+    "full_name": "Sofia Gomez",
+    "group": "9C",
+    "subjects": {
+      "spanish": 100,
+      "english": 76,
+      "social_studies": 64,
+      "science": 74
+    }
+  },
+  {
+    "full_name": "Daniela Sanchez",
+    "group": "9A",
+    "subjects": {
+      "spanish": 76,
+      "english": 98,
+      "social_studies": 80,
+      "science": 69
+    }
+  },
+  {
+    "full_name": "Pedro Rodriguez",
+    "group": "7C",
+    "subjects": {
+      "spanish": 85,
+      "english": 93,
+      "social_studies": 62,
+      "science": 62
+    }
+  },
+  {
+    "full_name": "Laura Martinez",
+    "group": "8A",
+    "subjects": {
+      "spanish": 65,
+      "english": 87,
+      "social_studies": 61,
+      "science": 89
+    }
+  },
+  {
+    "full_name": "Juan Gomez",
+    "group": "9C",
+    "subjects": {
+      "spanish": 91,
+      "english": 84,
+      "social_studies": 91,
+      "science": 97
+    }
+  },
+  {
+    "full_name": "Carlos Rodriguez",
+    "group": "8C",
+    "subjects": {
+      "spanish": 62,
+      "english": 69,
+      "social_studies": 71,
+      "science": 92
+    }
+  },
+  {
+    "full_name": "Sofia Hernandez",
+    "group": "11C",
+    "subjects": {
+      "spanish": 63,
+      "english": 81,
+      "social_studies": 75,
+      "science": 95
+    }
+  },
+  {
+    "full_name": "Luis Lopez",
+    "group": "11A",
+    "subjects": {
+      "spanish": 71,
+      "english": 71,
+      "social_studies": 84,
+      "science": 87
+    }
+  },
+  {
+    "full_name": "Luis Lopez",
+    "group": "9C",
+    "subjects": {
+      "spanish": 98,
+      "english": 75,
+      "social_studies": 93,
+      "science": 92
+    }
+  },
+  {
+    "full_name": "Maria Perez",
+    "group": "11C",
+    "subjects": {
+      "spanish": 96,
+      "english": 83,
+      "social_studies": 66,
+      "science": 65
+    }
+  },
+  {
+    "full_name": "Ana Hernandez",
+    "group": "7A",
+    "subjects": {
+      "spanish": 91,
+      "english": 98,
+      "social_studies": 86,
+      "science": 97
+    }
+  },
+  {
+    "full_name": "Ana Gomez",
+    "group": "7C",
+    "subjects": {
+      "spanish": 82,
+      "english": 76,
+      "social_studies": 83,
+      "science": 63
+    }
+  },
+  {
+    "full_name": "Juan Lopez",
+    "group": "9B",
+    "subjects": {
+      "spanish": 79,
+      "english": 82,
+      "social_studies": 98,
+      "science": 91
+    }
+  },
+  {
+    "full_name": "Ana Lopez",
+    "group": "8C",
+    "subjects": {
+      "spanish": 64,
+      "english": 74,
+      "social_studies": 72,
+      "science": 99
+    }
+  },
+  {
+    "full_name": "Pedro Gomez",
+    "group": "11B",
+    "subjects": {
+      "spanish": 97,
+      "english": 73,
+      "social_studies": 65,
+      "science": 80
+    }
+  },
+  {
+    "full_name": "Maria Sanchez",
+    "group": "10A",
+    "subjects": {
+      "spanish": 90,
+      "english": 63,
+      "social_studies": 100,
+      "science": 69
+    }
+  },
+  {
+    "full_name": "Maria Ramirez",
+    "group": "11B",
+    "subjects": {
+      "spanish": 87,
+      "english": 92,
+      "social_studies": 80,
+      "science": 60
+    }
+  },
+  {
+    "full_name": "Maria Martinez",
+    "group": "9B",
+    "subjects": {
+      "spanish": 86,
+      "english": 67,
+      "social_studies": 95,
+      "science": 73
+    }
+  },
+  {
+    "full_name": "Luis Ramirez",
+    "group": "8C",
+    "subjects": {
+      "spanish": 63,
+      "english": 62,
+      "social_studies": 72,
+      "science": 72
+    }
+  },
+  {
+    "full_name": "Sofia Rodriguez",
+    "group": "8A",
+    "subjects": {
+      "spanish": 91,
+      "english": 64,
+      "social_studies": 66,
+      "science": 69
+    }
+  },
+  {
+    "full_name": "Carlos Hernandez",
+    "group": "8B",
+    "subjects": {
+      "spanish": 91,
+      "english": 72,
+      "social_studies": 63,
+      "science": 91
+    }
+  },
+  {
+    "full_name": "Laura Hernandez",
+    "group": "9A",
+    "subjects": {
+      "spanish": 90,
+      "english": 65,
+      "social_studies": 77,
+      "science": 76
+    }
+  },
+  {
+    "full_name": "Carlos Rodriguez",
+    "group": "7B",
+    "subjects": {
+      "spanish": 61,
+      "english": 72,
+      "social_studies": 83,
+      "science": 60
+    }
+  },
+  {
+    "full_name": "Carlos Ramirez",
+    "group": "10A",
+    "subjects": {
+      "spanish": 85,
+      "english": 93,
+      "social_studies": 88,
+      "science": 99
+    }
+  },
+  {
+    "full_name": "Ana Perez",
+    "group": "8A",
+    "subjects": {
+      "spanish": 66,
+      "english": 64,
+      "social_studies": 71,
+      "science": 89
+    }
+  },
+  {
+    "full_name": "Maria Gomez",
+    "group": "7C",
+    "subjects": {
+      "spanish": 84,
+      "english": 70,
+      "social_studies": 97,
+      "science": 99
+    }
+  },
+  {
+    "full_name": "Juan Hernandez",
+    "group": "11A",
+    "subjects": {
+      "spanish": 91,
+      "english": 69,
+      "social_studies": 61,
+      "science": 82
+    }
+  },
+  {
+    "full_name": "Daniela Sanchez",
+    "group": "8A",
+    "subjects": {
+      "spanish": 99,
+      "english": 88,
+      "social_studies": 96,
+      "science": 97
+    }
+  },
+  {
+    "full_name": "Luis Sanchez",
+    "group": "11C",
+    "subjects": {
+      "spanish": 64,
+      "english": 74,
+      "social_studies": 89,
+      "science": 100
+    }
+  },
+  {
+    "full_name": "Juan Rodriguez",
+    "group": "9C",
+    "subjects": {
+      "spanish": 68,
+      "english": 92,
+      "social_studies": 87,
+      "science": 67
+    }
+  },
+  {
+    "full_name": "Luis Hernandez",
+    "group": "9C",
+    "subjects": {
+      "spanish": 81,
+      "english": 90,
+      "social_studies": 98,
+      "science": 81
+    }
+  },
+  {
+    "full_name": "Pedro Martinez",
+    "group": "10C",
+    "subjects": {
+      "spanish": 98,
+      "english": 84,
+      "social_studies": 90,
+      "science": 98
+    }
+  },
+  {
+    "full_name": "Daniela Perez",
+    "group": "9A",
+    "subjects": {
+      "spanish": 89,
+      "english": 79,
+      "social_studies": 87,
+      "science": 60
+    }
+  },
+  {
+    "full_name": "Carlos Martinez",
+    "group": "7B",
+    "subjects": {
+      "spanish": 78,
+      "english": 92,
+      "social_studies": 91,
+      "science": 86
+    }
+  },
+  {
+    "full_name": "Maria Rodriguez",
+    "group": "7A",
+    "subjects": {
+      "spanish": 98,
+      "english": 81,
+      "social_studies": 74,
+      "science": 63
+    }
+  },
+  {
+    "full_name": "Miguel Lopez",
+    "group": "9B",
+    "subjects": {
+      "spanish": 95,
+      "english": 69,
+      "social_studies": 73,
+      "science": 90
+    }
+  },
+  {
+    "full_name": "Juan Gomez",
+    "group": "8C",
+    "subjects": {
+      "spanish": 68,
+      "english": 75,
+      "social_studies": 79,
+      "science": 94
+    }
+  },
+  {
+    "full_name": "Carlos Sanchez",
+    "group": "11B",
+    "subjects": {
+      "spanish": 97,
+      "english": 83,
+      "social_studies": 96,
+      "science": 60
+    }
+  },
+  {
+    "full_name": "Miguel Rodriguez",
+    "group": "7B",
+    "subjects": {
+      "spanish": 98,
+      "english": 65,
+      "social_studies": 91,
+      "science": 99
+    }
+  },
+  {
+    "full_name": "Miguel Gomez",
+    "group": "11A",
+    "subjects": {
+      "spanish": 72,
+      "english": 83,
+      "social_studies": 66,
+      "science": 64
+    }
+  },
+  {
+    "full_name": "Maria Perez",
+    "group": "10B",
+    "subjects": {
+      "spanish": 64,
+      "english": 82,
+      "social_studies": 96,
+      "science": 60
+    }
+  },
+  {
+    "full_name": "Luis Gomez",
+    "group": "11A",
+    "subjects": {
+      "spanish": 81,
+      "english": 84,
+      "social_studies": 85,
+      "science": 95
+    }
+  },
+  {
+    "full_name": "Sofia Sanchez",
+    "group": "9B",
+    "subjects": {
+      "spanish": 98,
+      "english": 99,
+      "social_studies": 78,
+      "science": 67
+    }
+  },
+  {
+    "full_name": "Ana Perez",
+    "group": "11C",
+    "subjects": {
+      "spanish": 69,
+      "english": 76,
+      "social_studies": 86,
+      "science": 93
+    }
+  },
+  {
+    "full_name": "Pedro Sanchez",
+    "group": "8A",
+    "subjects": {
+      "spanish": 97,
+      "english": 76,
+      "social_studies": 76,
+      "science": 61
+    }
+  },
+  {
+    "full_name": "Maria Martinez",
+    "group": "9A",
+    "subjects": {
+      "spanish": 60,
+      "english": 65,
+      "social_studies": 65,
+      "science": 85
+    }
+  },
+  {
+    "full_name": "Sofia Rodriguez",
+    "group": "11C",
+    "subjects": {
+      "spanish": 95,
+      "english": 94,
+      "social_studies": 99,
+      "science": 68
+    }
+  },
+  {
+    "full_name": "Maria Perez",
+    "group": "7C",
+    "subjects": {
+      "spanish": 100,
+      "english": 66,
+      "social_studies": 60,
+      "science": 97
+    }
+  },
+  {
+    "full_name": "Pedro Lopez",
+    "group": "8A",
+    "subjects": {
+      "spanish": 66,
+      "english": 77,
+      "social_studies": 62,
+      "science": 66
+    }
+  },
+  {
+    "full_name": "Sofia Ramirez",
+    "group": "10C",
+    "subjects": {
+      "spanish": 99,
+      "english": 78,
+      "social_studies": 75,
+      "science": 83
+    }
+  },
+  {
+    "full_name": "Carlos Ramirez",
+    "group": "7A",
+    "subjects": {
+      "spanish": 72,
+      "english": 90,
+      "social_studies": 90,
+      "science": 94
+    }
+  },
+  {
+    "full_name": "Maria Ramirez",
+    "group": "9C",
+    "subjects": {
+      "spanish": 95,
+      "english": 81,
+      "social_studies": 80,
+      "science": 91
+    }
+  },
+  {
+    "full_name": "Ana Rodriguez",
+    "group": "7C",
+    "subjects": {
+      "spanish": 79,
+      "english": 78,
+      "social_studies": 81,
+      "science": 94
+    }
+  },
+  {
+    "full_name": "Daniela Lopez",
+    "group": "10A",
+    "subjects": {
+      "spanish": 87,
+      "english": 99,
+      "social_studies": 74,
+      "science": 69
+    }
+  },
+  {
+    "full_name": "Ana Martinez",
+    "group": "9C",
+    "subjects": {
+      "spanish": 62,
+      "english": 95,
+      "social_studies": 67,
+      "science": 60
+    }
+  },
+  {
+    "full_name": "Carlos Ramirez",
+    "group": "8A",
+    "subjects": {
+      "spanish": 99,
+      "english": 65,
+      "social_studies": 84,
+      "science": 99
+    }
+  },
+  {
+    "full_name": "Pedro Rodriguez",
+    "group": "8C",
+    "subjects": {
+      "spanish": 96,
+      "english": 99,
+      "social_studies": 77,
+      "science": 85
+    }
+  },
+  {
+    "full_name": "Daniela Ramirez",
+    "group": "9A",
+    "subjects": {
+      "spanish": 77,
+      "english": 62,
+      "social_studies": 80,
+      "science": 100
+    }
+  },
+  {
+    "full_name": "Carlos Rodriguez",
+    "group": "7A",
+    "subjects": {
+      "spanish": 71,
+      "english": 82,
+      "social_studies": 68,
+      "science": 61
+    }
+  },
+  {
+    "full_name": "Juan Hernandez",
+    "group": "7C",
+    "subjects": {
+      "spanish": 81,
+      "english": 79,
+      "social_studies": 80,
+      "science": 81
+    }
+  },
+  {
+    "full_name": "Ana Gomez",
+    "group": "8C",
+    "subjects": {
+      "spanish": 99,
+      "english": 98,
+      "social_studies": 70,
+      "science": 99
+    }
+  },
+  {
+    "full_name": "Maria Perez",
+    "group": "9A",
+    "subjects": {
+      "spanish": 81,
+      "english": 62,
+      "social_studies": 76,
+      "science": 64
+    }
+  },
+  {
+    "full_name": "Pedro Sanchez",
+    "group": "10C",
+    "subjects": {
+      "spanish": 75,
+      "english": 86,
+      "social_studies": 90,
+      "science": 80
+    }
+  },
+  {
+    "full_name": "Ana Perez",
+    "group": "7B",
+    "subjects": {
+      "spanish": 65,
+      "english": 89,
+      "social_studies": 88,
+      "science": 88
+    }
+  },
+  {
+    "full_name": "Daniela Hernandez",
+    "group": "9A",
+    "subjects": {
+      "spanish": 87,
+      "english": 88,
+      "social_studies": 77,
+      "science": 84
+    }
+  },
+  {
+    "full_name": "Juan Hernandez",
+    "group": "11C",
+    "subjects": {
+      "spanish": 77,
+      "english": 96,
+      "social_studies": 86,
+      "science": 83
+    }
+  },
+  {
+    "full_name": "Daniela Martinez",
+    "group": "11C",
+    "subjects": {
+      "spanish": 100,
+      "english": 80,
+      "social_studies": 90,
+      "science": 66
+    }
+  },
+  {
+    "full_name": "Luis Sanchez",
+    "group": "9B",
+    "subjects": {
+      "spanish": 98,
+      "english": 90,
+      "social_studies": 94,
+      "science": 67
+    }
+  },
+  {
+    "full_name": "Luis Sanchez",
+    "group": "7A",
+    "subjects": {
+      "spanish": 66,
+      "english": 93,
+      "social_studies": 97,
+      "science": 78
+    }
+  },
+  {
+    "full_name": "Laura Gomez",
+    "group": "7B",
+    "subjects": {
+      "spanish": 80,
+      "english": 95,
+      "social_studies": 63,
+      "science": 90
+    }
+  },
+  {
+    "full_name": "Miguel Martinez",
+    "group": "9A",
+    "subjects": {
+      "spanish": 93,
+      "english": 63,
+      "social_studies": 96,
+      "science": 93
+    }
+  },
+  {
+    "full_name": "Carlos Rodriguez",
+    "group": "10B",
+    "subjects": {
+      "spanish": 83,
+      "english": 97,
+      "social_studies": 91,
+      "science": 71
+    }
+  },
+  {
+    "full_name": "Sofia Rodriguez",
+    "group": "10C",
+    "subjects": {
+      "spanish": 93,
+      "english": 62,
+      "social_studies": 69,
+      "science": 98
+    }
+  },
+  {
+    "full_name": "Pedro Perez",
+    "group": "10C",
+    "subjects": {
+      "spanish": 74,
+      "english": 75,
+      "social_studies": 86,
+      "science": 79
+    }
+  },
+  {
+    "full_name": "Miguel Martinez",
+    "group": "11C",
+    "subjects": {
+      "spanish": 60,
+      "english": 62,
+      "social_studies": 61,
+      "science": 70
+    }
+  },
+  {
+    "full_name": "Ana Martinez",
+    "group": "11C",
+    "subjects": {
+      "spanish": 67,
+      "english": 60,
+      "social_studies": 61,
+      "science": 80
+    }
+  },
+  {
+    "full_name": "Maria Hernandez",
+    "group": "9A",
+    "subjects": {
+      "spanish": 93,
+      "english": 87,
+      "social_studies": 92,
+      "science": 80
+    }
+  },
+  {
+    "full_name": "Miguel Hernandez",
+    "group": "7B",
+    "subjects": {
+      "spanish": 95,
+      "english": 60,
+      "social_studies": 81,
+      "science": 100
+    }
+  },
+  {
+    "full_name": "Pedro Gomez",
+    "group": "11A",
+    "subjects": {
+      "spanish": 65,
+      "english": 66,
+      "social_studies": 62,
+      "science": 74
+    }
+  },
+  {
+    "full_name": "Daniela Ramirez",
+    "group": "7A",
+    "subjects": {
+      "spanish": 64,
+      "english": 96,
+      "social_studies": 61,
+      "science": 89
+    }
+  },
+  {
+    "full_name": "Miguel Perez",
+    "group": "8C",
+    "subjects": {
+      "spanish": 91,
+      "english": 69,
+      "social_studies": 96,
+      "science": 87
+    }
+  },
+  {
+    "full_name": "Carlos Hernandez",
+    "group": "9A",
+    "subjects": {
+      "spanish": 76,
+      "english": 97,
+      "social_studies": 61,
+      "science": 81
+    }
+  },
+  {
+    "full_name": "Miguel Hernandez",
+    "group": "10B",
+    "subjects": {
+      "spanish": 93,
+      "english": 94,
+      "social_studies": 60,
+      "science": 67
+    }
+  },
+  {
+    "full_name": "Laura Lopez",
+    "group": "8C",
+    "subjects": {
+      "spanish": 100,
+      "english": 62,
+      "social_studies": 93,
+      "science": 100
+    }
+  },
+  {
+    "full_name": "Juan Rodriguez",
+    "group": "8B",
+    "subjects": {
+      "spanish": 81,
+      "english": 72,
+      "social_studies": 64,
+      "science": 88
+    }
+  },
+  {
+    "full_name": "Juan Ramirez",
+    "group": "8B",
+    "subjects": {
+      "spanish": 92,
+      "english": 74,
+      "social_studies": 86,
+      "science": 84
+    }
+  },
+  {
+    "full_name": "Pedro Lopez",
+    "group": "7A",
+    "subjects": {
+      "spanish": 72,
+      "english": 70,
+      "social_studies": 86,
+      "science": 89
+    }
+  },
+  {
+    "full_name": "Daniela Hernandez",
+    "group": "9B",
+    "subjects": {
+      "spanish": 87,
+      "english": 74,
+      "social_studies": 99,
+      "science": 96
+    }
+  },
+  {
+    "full_name": "Maria Rodriguez",
+    "group": "9A",
+    "subjects": {
+      "spanish": 87,
+      "english": 66,
+      "social_studies": 63,
+      "science": 96
+    }
+  },
+  {
+    "full_name": "Carlos Gomez",
+    "group": "10A",
+    "subjects": {
+      "spanish": 91,
+      "english": 100,
+      "social_studies": 100,
+      "science": 80
+    }
+  },
+  {
+    "full_name": "Carlos Hernandez",
+    "group": "8C",
+    "subjects": {
+      "spanish": 64,
+      "english": 80,
+      "social_studies": 72,
+      "science": 90
+    }
+  },
+  {
+    "full_name": "Juan Perez",
+    "group": "8A",
+    "subjects": {
+      "spanish": 63,
+      "english": 62,
+      "social_studies": 99,
+      "science": 67
+    }
+  },
+  {
+    "full_name": "Pedro Lopez",
+    "group": "7C",
+    "subjects": {
+      "spanish": 87,
+      "english": 77,
+      "social_studies": 90,
+      "science": 60
+    }
+  },
+  {
+    "full_name": "Carlos Hernandez",
+    "group": "10C",
+    "subjects": {
+      "spanish": 68,
+      "english": 85,
+      "social_studies": 72,
+      "science": 78
+    }
+  },
+  {
+    "full_name": "Maria Rodriguez",
+    "group": "11A",
+    "subjects": {
+      "spanish": 61,
+      "english": 98,
+      "social_studies": 78,
+      "science": 72
+    }
+  },
+  {
+    "full_name": "Laura Rodriguez",
+    "group": "9B",
+    "subjects": {
+      "spanish": 68,
+      "english": 88,
+      "social_studies": 82,
+      "science": 86
+    }
+  },
+  {
+    "full_name": "Maria Hernandez",
+    "group": "8C",
+    "subjects": {
+      "spanish": 95,
+      "english": 97,
+      "social_studies": 89,
+      "science": 75
+    }
+  },
+  {
+    "full_name": "Pedro Gomez",
+    "group": "10C",
+    "subjects": {
+      "spanish": 83,
+      "english": 65,
+      "social_studies": 76,
+      "science": 84
+    }
+  },
+  {
+    "full_name": "Miguel Rodriguez",
+    "group": "8C",
+    "subjects": {
+      "spanish": 70,
+      "english": 89,
+      "social_studies": 66,
+      "science": 92
+    }
+  },
+  {
+    "full_name": "Pedro Gomez",
+    "group": "7C",
+    "subjects": {
+      "spanish": 97,
+      "english": 62,
+      "social_studies": 72,
+      "science": 62
+    }
+  },
+  {
+    "full_name": "Miguel Martinez",
+    "group": "8B",
+    "subjects": {
+      "spanish": 96,
+      "english": 87,
+      "social_studies": 74,
+      "science": 72
+    }
+  },
+  {
+    "full_name": "Maria Ramirez",
+    "group": "8B",
+    "subjects": {
+      "spanish": 67,
+      "english": 80,
+      "social_studies": 81,
+      "science": 81
+    }
+  },
+  {
+    "full_name": "Pedro Ramirez",
+    "group": "10C",
+    "subjects": {
+      "spanish": 93,
+      "english": 96,
+      "social_studies": 98,
+      "science": 91
+    }
+  },
+  {
+    "full_name": "Laura Sanchez",
+    "group": "10C",
+    "subjects": {
+      "spanish": 65,
+      "english": 94,
+      "social_studies": 95,
+      "science": 97
+    }
+  },
+  {
+    "full_name": "Laura Lopez",
+    "group": "8B",
+    "subjects": {
+      "spanish": 83,
+      "english": 92,
+      "social_studies": 79,
+      "science": 72
+    }
+  },
+  {
+    "full_name": "Ana Sanchez",
+    "group": "11B",
+    "subjects": {
+      "spanish": 71,
+      "english": 89,
+      "social_studies": 82,
+      "science": 99
+    }
+  },
+  {
+    "full_name": "Maria Hernandez",
+    "group": "8B",
+    "subjects": {
+      "spanish": 73,
+      "english": 78,
+      "social_studies": 86,
+      "science": 69
+    }
+  },
+  {
+    "full_name": "Carlos Perez",
+    "group": "7C",
+    "subjects": {
+      "spanish": 97,
+      "english": 62,
+      "social_studies": 80,
+      "science": 95
+    }
+  },
+  {
+    "full_name": "Laura Perez",
+    "group": "10C",
+    "subjects": {
+      "spanish": 93,
+      "english": 96,
+      "social_studies": 82,
+      "science": 77
+    }
+  },
+  {
+    "full_name": "Luis Perez",
+    "group": "8A",
+    "subjects": {
+      "spanish": 67,
+      "english": 90,
+      "social_studies": 75,
+      "science": 61
+    }
+  },
+  {
+    "full_name": "Laura Gomez",
+    "group": "10A",
+    "subjects": {
+      "spanish": 60,
+      "english": 79,
+      "social_studies": 96,
+      "science": 84
+    }
+  },
+  {
+    "full_name": "Daniela Gomez",
+    "group": "11C",
+    "subjects": {
+      "spanish": 76,
+      "english": 96,
+      "social_studies": 87,
+      "science": 62
+    }
+  },
+  {
+    "full_name": "Ana Gomez",
+    "group": "8B",
+    "subjects": {
+      "spanish": 62,
+      "english": 85,
+      "social_studies": 99,
+      "science": 78
+    }
+  },
+  {
+    "full_name": "Laura Sanchez",
+    "group": "7A",
+    "subjects": {
+      "spanish": 71,
+      "english": 91,
+      "social_studies": 73,
+      "science": 89
+    }
+  },
+  {
+    "full_name": "Carlos Hernandez",
+    "group": "10A",
+    "subjects": {
+      "spanish": 70,
+      "english": 96,
+      "social_studies": 77,
+      "science": 60
+    }
+  },
+  {
+    "full_name": "Sofia Rodriguez",
+    "group": "11B",
+    "subjects": {
+      "spanish": 61,
+      "english": 62,
+      "social_studies": 79,
+      "science": 98
+    }
+  },
+  {
+    "full_name": "Juan Ramirez",
+    "group": "10A",
+    "subjects": {
+      "spanish": 86,
+      "english": 96,
+      "social_studies": 79,
+      "science": 82
+    }
+  },
+  {
+    "full_name": "Carlos Lopez",
+    "group": "9A",
+    "subjects": {
+      "spanish": 97,
+      "english": 97,
+      "social_studies": 69,
+      "science": 84
+    }
+  },
+  {
+    "full_name": "Ana Hernandez",
+    "group": "8A",
+    "subjects": {
+      "spanish": 98,
+      "english": 93,
+      "social_studies": 64,
+      "science": 90
+    }
+  },
+  {
+    "full_name": "Pedro Ramirez",
+    "group": "11B",
+    "subjects": {
+      "spanish": 60,
+      "english": 98,
+      "social_studies": 73,
+      "science": 91
+    }
+  },
+  {
+    "full_name": "Luis Perez",
+    "group": "11A",
+    "subjects": {
+      "spanish": 90,
+      "english": 78,
+      "social_studies": 64,
+      "science": 97
+    }
+  },
+  {
+    "full_name": "Luis Sanchez",
+    "group": "9A",
+    "subjects": {
+      "spanish": 91,
+      "english": 74,
+      "social_studies": 62,
+      "science": 95
+    }
+  },
+  {
+    "full_name": "Juan Rodriguez",
+    "group": "8A",
+    "subjects": {
+      "spanish": 68,
+      "english": 61,
+      "social_studies": 97,
+      "science": 62
+    }
+  },
+  {
+    "full_name": "Ana Ramirez",
+    "group": "8B",
+    "subjects": {
+      "spanish": 69,
+      "english": 99,
+      "social_studies": 70,
+      "science": 96
+    }
+  },
+  {
+    "full_name": "Laura Perez",
+    "group": "8C",
+    "subjects": {
+      "spanish": 61,
+      "english": 87,
+      "social_studies": 73,
+      "science": 93
+    }
+  },
+  {
+    "full_name": "Daniela Perez",
+    "group": "9B",
+    "subjects": {
+      "spanish": 71,
+      "english": 61,
+      "social_studies": 67,
+      "science": 68
+    }
+  },
+  {
+    "full_name": "Maria Martinez",
+    "group": "7B",
+    "subjects": {
+      "spanish": 94,
+      "english": 100,
+      "social_studies": 77,
+      "science": 86
+    }
+  },
+  {
+    "full_name": "Carlos Lopez",
+    "group": "11A",
+    "subjects": {
+      "spanish": 79,
+      "english": 78,
+      "social_studies": 84,
+      "science": 96
+    }
+  },
+  {
+    "full_name": "Daniela Rodriguez",
+    "group": "9C",
+    "subjects": {
+      "spanish": 89,
+      "english": 82,
+      "social_studies": 80,
+      "science": 100
+    }
+  },
+  {
+    "full_name": "Miguel Hernandez",
+    "group": "11A",
+    "subjects": {
+      "spanish": 85,
+      "english": 91,
+      "social_studies": 84,
+      "science": 71
+    }
+  },
+  {
+    "full_name": "Pedro Rodriguez",
+    "group": "10B",
+    "subjects": {
+      "spanish": 75,
+      "english": 84,
+      "social_studies": 88,
+      "science": 84
+    }
+  },
+  {
+    "full_name": "Luis Lopez",
+    "group": "8B",
+    "subjects": {
+      "spanish": 81,
+      "english": 73,
+      "social_studies": 66,
+      "science": 61
+    }
+  },
+  {
+    "full_name": "Juan Rodriguez",
+    "group": "10B",
+    "subjects": {
+      "spanish": 79,
+      "english": 71,
+      "social_studies": 79,
+      "science": 60
+    }
+  },
+  {
+    "full_name": "Laura Lopez",
+    "group": "11C",
+    "subjects": {
+      "spanish": 70,
+      "english": 97,
+      "social_studies": 97,
+      "science": 65
+    }
+  },
+  {
+    "full_name": "Ana Hernandez",
+    "group": "9B",
+    "subjects": {
+      "spanish": 92,
+      "english": 83,
+      "social_studies": 100,
+      "science": 69
+    }
+  },
+  {
+    "full_name": "Sofia Sanchez",
+    "group": "8C",
+    "subjects": {
+      "spanish": 60,
+      "english": 89,
+      "social_studies": 62,
+      "science": 63
+    }
+  },
+  {
+    "full_name": "Sofia Rodriguez",
+    "group": "7C",
+    "subjects": {
+      "spanish": 66,
+      "english": 60,
+      "social_studies": 95,
+      "science": 74
+    }
+  },
+  {
+    "full_name": "Maria Perez",
+    "group": "9C",
+    "subjects": {
+      "spanish": 91,
+      "english": 74,
+      "social_studies": 79,
+      "science": 69
+    }
+  },
+  {
+    "full_name": "Sofia Lopez",
+    "group": "7A",
+    "subjects": {
+      "spanish": 60,
+      "english": 79,
+      "social_studies": 86,
+      "science": 85
+    }
+  },
+  {
+    "full_name": "Ana Ramirez",
+    "group": "11A",
+    "subjects": {
+      "spanish": 71,
+      "english": 91,
+      "social_studies": 64,
+      "science": 88
+    }
+  },
+  {
+    "full_name": "Ana Gomez",
+    "group": "10C",
+    "subjects": {
+      "spanish": 63,
+      "english": 80,
+      "social_studies": 63,
+      "science": 74
+    }
+  },
+  {
+    "full_name": "Laura Perez",
+    "group": "7A",
+    "subjects": {
+      "spanish": 67,
+      "english": 85,
+      "social_studies": 91,
+      "science": 96
+    }
+  },
+  {
+    "full_name": "Pedro Hernandez",
+    "group": "11B",
+    "subjects": {
+      "spanish": 69,
+      "english": 74,
+      "social_studies": 85,
+      "science": 72
+    }
+  },
+  {
+    "full_name": "Juan Lopez",
+    "group": "11C",
+    "subjects": {
+      "spanish": 77,
+      "english": 92,
+      "social_studies": 70,
+      "science": 83
+    }
+  },
+  {
+    "full_name": "Sofia Sanchez",
+    "group": "11A",
+    "subjects": {
+      "spanish": 82,
+      "english": 72,
+      "social_studies": 91,
+      "science": 94
+    }
+  },
+  {
+    "full_name": "Pedro Hernandez",
+    "group": "8A",
+    "subjects": {
+      "spanish": 75,
+      "english": 63,
+      "social_studies": 94,
+      "science": 69
+    }
+  },
+  {
+    "full_name": "Sofia Hernandez",
+    "group": "10C",
+    "subjects": {
+      "spanish": 60,
+      "english": 82,
+      "social_studies": 70,
+      "science": 81
+    }
+  },
+  {
+    "full_name": "Ana Sanchez",
+    "group": "11A",
+    "subjects": {
+      "spanish": 63,
+      "english": 98,
+      "social_studies": 73,
+      "science": 71
+    }
+  },
+  {
+    "full_name": "Ana Rodriguez",
+    "group": "9A",
+    "subjects": {
+      "spanish": 81,
+      "english": 80,
+      "social_studies": 97,
+      "science": 95
+    }
+  },
+  {
+    "full_name": "Miguel Lopez",
+    "group": "11B",
+    "subjects": {
+      "spanish": 70,
+      "english": 80,
+      "social_studies": 82,
+      "science": 86
+    }
+  },
+  {
+    "full_name": "Miguel Ramirez",
+    "group": "8C",
+    "subjects": {
+      "spanish": 69,
+      "english": 92,
+      "social_studies": 74,
+      "science": 73
+    }
+  },
+  {
+    "full_name": "Daniela Perez",
+    "group": "7A",
+    "subjects": {
+      "spanish": 74,
+      "english": 81,
+      "social_studies": 90,
+      "science": 71
+    }
+  },
+  {
+    "full_name": "Juan Martinez",
+    "group": "7B",
+    "subjects": {
+      "spanish": 79,
+      "english": 85,
+      "social_studies": 75,
+      "science": 68
+    }
+  },
+  {
+    "full_name": "Miguel Sanchez",
+    "group": "10A",
+    "subjects": {
+      "spanish": 88,
+      "english": 64,
+      "social_studies": 81,
+      "science": 91
+    }
+  },
+  {
+    "full_name": "Pedro Rodriguez",
+    "group": "10A",
+    "subjects": {
+      "spanish": 76,
+      "english": 71,
+      "social_studies": 93,
+      "science": 93
+    }
+  },
+  {
+    "full_name": "Pedro Rodriguez",
+    "group": "9A",
+    "subjects": {
+      "spanish": 78,
+      "english": 88,
+      "social_studies": 89,
+      "science": 76
+    }
+  },
+  {
+    "full_name": "Laura Martinez",
+    "group": "7B",
+    "subjects": {
+      "spanish": 78,
+      "english": 94,
+      "social_studies": 95,
+      "science": 89
+    }
+  },
+  {
+    "full_name": "Pedro Ramirez",
+    "group": "7B",
+    "subjects": {
+      "spanish": 83,
+      "english": 100,
+      "social_studies": 76,
+      "science": 90
+    }
+  },
+  {
+    "full_name": "Miguel Martinez",
+    "group": "10A",
+    "subjects": {
+      "spanish": 75,
+      "english": 67,
+      "social_studies": 71,
+      "science": 90
+    }
+  },
+  {
+    "full_name": "Pedro Martinez",
+    "group": "9B",
+    "subjects": {
+      "spanish": 82,
+      "english": 89,
+      "social_studies": 65,
+      "science": 61
+    }
+  },
+  {
+    "full_name": "Daniela Hernandez",
+    "group": "10C",
+    "subjects": {
+      "spanish": 98,
+      "english": 79,
+      "social_studies": 64,
+      "science": 61
+    }
+  },
+  {
+    "full_name": "Juan Martinez",
+    "group": "10A",
+    "subjects": {
+      "spanish": 77,
+      "english": 79,
+      "social_studies": 77,
+      "science": 62
+    }
+  },
+  {
+    "full_name": "Carlos Rodriguez",
+    "group": "11A",
+    "subjects": {
+      "spanish": 77,
+      "english": 80,
+      "social_studies": 68,
+      "science": 85
+    }
+  },
+  {
+    "full_name": "Pedro Rodriguez",
+    "group": "11C",
+    "subjects": {
+      "spanish": 63,
+      "english": 87,
+      "social_studies": 92,
+      "science": 94
+    }
+  },
+  {
+    "full_name": "Pedro Perez",
+    "group": "8C",
+    "subjects": {
+      "spanish": 92,
+      "english": 78,
+      "social_studies": 81,
+      "science": 84
+    }
+  },
+  {
+    "full_name": "Daniela Ramirez",
+    "group": "9C",
+    "subjects": {
+      "spanish": 72,
+      "english": 100,
+      "social_studies": 83,
+      "science": 66
+    }
+  },
+  {
+    "full_name": "Juan Lopez",
+    "group": "7B",
+    "subjects": {
+      "spanish": 60,
+      "english": 80,
+      "social_studies": 94,
+      "science": 69
+    }
+  },
+  {
+    "full_name": "Daniela Rodriguez",
+    "group": "7A",
+    "subjects": {
+      "spanish": 65,
+      "english": 88,
+      "social_studies": 99,
+      "science": 91
+    }
+  },
+  {
+    "full_name": "Daniela Hernandez",
+    "group": "11C",
+    "subjects": {
+      "spanish": 78,
+      "english": 96,
+      "social_studies": 60,
+      "science": 84
+    }
+  },
+  {
+    "full_name": "Juan Sanchez",
+    "group": "9B",
+    "subjects": {
+      "spanish": 78,
+      "english": 94,
+      "social_studies": 79,
+      "science": 78
+    }
+  },
+  {
+    "full_name": "Carlos Martinez",
+    "group": "11C",
+    "subjects": {
+      "spanish": 91,
+      "english": 61,
+      "social_studies": 82,
+      "science": 87
+    }
+  },
+  {
+    "full_name": "Carlos Rodriguez",
+    "group": "11C",
+    "subjects": {
+      "spanish": 71,
+      "english": 69,
+      "social_studies": 71,
+      "science": 99
+    }
+  },
+  {
+    "full_name": "Carlos Sanchez",
+    "group": "10C",
+    "subjects": {
+      "spanish": 93,
+      "english": 95,
+      "social_studies": 89,
+      "science": 66
+    }
+  },
+  {
+    "full_name": "Daniela Perez",
+    "group": "7B",
+    "subjects": {
+      "spanish": 82,
+      "english": 60,
+      "social_studies": 80,
+      "science": 84
+    }
+  },
+  {
+    "full_name": "Sofia Sanchez",
+    "group": "10B",
+    "subjects": {
+      "spanish": 83,
+      "english": 90,
+      "social_studies": 75,
+      "science": 93
+    }
+  },
+  {
+    "full_name": "Laura Hernandez",
+    "group": "11A",
+    "subjects": {
+      "spanish": 69,
+      "english": 77,
+      "social_studies": 100,
+      "science": 61
+    }
+  },
+  {
+    "full_name": "Sofia Gomez",
+    "group": "10A",
+    "subjects": {
+      "spanish": 79,
+      "english": 66,
+      "social_studies": 61,
+      "science": 100
+    }
+  },
+  {
+    "full_name": "Luis Gomez",
+    "group": "8B",
+    "subjects": {
+      "spanish": 69,
+      "english": 77,
+      "social_studies": 62,
+      "science": 77
+    }
+  },
+  {
+    "full_name": "Ana Gomez",
+    "group": "9C",
+    "subjects": {
+      "spanish": 92,
+      "english": 91,
+      "social_studies": 91,
+      "science": 86
+    }
+  },
+  {
+    "full_name": "Maria Gomez",
+    "group": "8A",
+    "subjects": {
+      "spanish": 100,
+      "english": 75,
+      "social_studies": 87,
+      "science": 83
+    }
+  },
+  {
+    "full_name": "Ana Rodriguez",
+    "group": "10B",
+    "subjects": {
+      "spanish": 97,
+      "english": 87,
+      "social_studies": 61,
+      "science": 60
+    }
+  },
+  {
+    "full_name": "Pedro Ramirez",
+    "group": "9C",
+    "subjects": {
+      "spanish": 74,
+      "english": 92,
+      "social_studies": 94,
+      "science": 88
+    }
+  },
+  {
+    "full_name": "Luis Lopez",
+    "group": "9B",
+    "subjects": {
+      "spanish": 60,
+      "english": 71,
+      "social_studies": 66,
+      "science": 85
+    }
+  },
+  {
+    "full_name": "Miguel Lopez",
+    "group": "9C",
+    "subjects": {
+      "spanish": 70,
+      "english": 77,
+      "social_studies": 89,
+      "science": 62
+    }
+  },
+  {
+    "full_name": "Luis Perez",
+    "group": "11B",
+    "subjects": {
+      "spanish": 85,
+      "english": 61,
+      "social_studies": 66,
+      "science": 69
+    }
+  },
+  {
+    "full_name": "Maria Lopez",
+    "group": "11B",
+    "subjects": {
+      "spanish": 76,
+      "english": 73,
+      "social_studies": 100,
+      "science": 70
+    }
+  },
+  {
+    "full_name": "Daniela Sanchez",
+    "group": "7B",
+    "subjects": {
+      "spanish": 70,
+      "english": 65,
+      "social_studies": 73,
+      "science": 82
+    }
+  },
+  {
+    "full_name": "Daniela Rodriguez",
+    "group": "8C",
+    "subjects": {
+      "spanish": 75,
+      "english": 100,
+      "social_studies": 86,
+      "science": 71
+    }
+  },
+  {
+    "full_name": "Laura Hernandez",
+    "group": "9C",
+    "subjects": {
+      "spanish": 82,
+      "english": 98,
+      "social_studies": 79,
+      "science": 81
+    }
+  },
+  {
+    "full_name": "Carlos Ramirez",
+    "group": "8C",
+    "subjects": {
+      "spanish": 84,
+      "english": 93,
+      "social_studies": 77,
+      "science": 88
+    }
+  },
+  {
+    "full_name": "Miguel Ramirez",
+    "group": "10A",
+    "subjects": {
+      "spanish": 68,
+      "english": 73,
+      "social_studies": 65,
+      "science": 95
+    }
+  },
+  {
+    "full_name": "Laura Rodriguez",
+    "group": "11C",
+    "subjects": {
+      "spanish": 71,
+      "english": 82,
+      "social_studies": 99,
+      "science": 77
+    }
+  },
+  {
+    "full_name": "Sofia Ramirez",
+    "group": "9C",
+    "subjects": {
+      "spanish": 78,
+      "english": 76,
+      "social_studies": 64,
+      "science": 92
+    }
+  },
+  {
+    "full_name": "Sofia Perez",
+    "group": "9C",
+    "subjects": {
+      "spanish": 96,
+      "english": 62,
+      "social_studies": 77,
+      "science": 80
+    }
+  },
+  {
+    "full_name": "Maria Martinez",
+    "group": "11B",
+    "subjects": {
+      "spanish": 94,
+      "english": 83,
+      "social_studies": 74,
+      "science": 61
+    }
+  },
+  {
+    "full_name": "Sofia Martinez",
+    "group": "7C",
+    "subjects": {
+      "spanish": 80,
+      "english": 93,
+      "social_studies": 96,
+      "science": 96
+    }
+  },
+  {
+    "full_name": "Daniela Gomez",
+    "group": "11B",
+    "subjects": {
+      "spanish": 98,
+      "english": 71,
+      "social_studies": 70,
+      "science": 74
+    }
+  },
+  {
+    "full_name": "Pedro Lopez",
+    "group": "10A",
+    "subjects": {
+      "spanish": 95,
+      "english": 80,
+      "social_studies": 73,
+      "science": 66
+    }
+  },
+  {
+    "full_name": "Miguel Hernandez",
+    "group": "11C",
+    "subjects": {
+      "spanish": 93,
+      "english": 95,
+      "social_studies": 96,
+      "science": 66
+    }
+  },
+  {
+    "full_name": "Pedro Rodriguez",
+    "group": "7A",
+    "subjects": {
+      "spanish": 61,
+      "english": 71,
+      "social_studies": 92,
+      "science": 77
+    }
+  },
+  {
+    "full_name": "Miguel Ramirez",
+    "group": "10C",
+    "subjects": {
+      "spanish": 65,
+      "english": 86,
+      "social_studies": 70,
+      "science": 69
+    }
+  },
+  {
+    "full_name": "Maria Sanchez",
+    "group": "7B",
+    "subjects": {
+      "spanish": 84,
+      "english": 73,
+      "social_studies": 70,
+      "science": 98
+    }
+  },
+  {
+    "full_name": "Ana Lopez",
+    "group": "11A",
+    "subjects": {
+      "spanish": 86,
+      "english": 73,
+      "social_studies": 76,
+      "science": 64
+    }
+  },
+  {
+    "full_name": "Miguel Perez",
+    "group": "9A",
+    "subjects": {
+      "spanish": 77,
+      "english": 90,
+      "social_studies": 99,
+      "science": 91
+    }
+  },
+  {
+    "full_name": "Luis Gomez",
+    "group": "11C",
+    "subjects": {
+      "spanish": 76,
+      "english": 65,
+      "social_studies": 73,
+      "science": 81
+    }
+  },
+  {
+    "full_name": "Sofia Gomez",
+    "group": "8C",
+    "subjects": {
+      "spanish": 94,
+      "english": 90,
+      "social_studies": 83,
+      "science": 97
+    }
+  },
+  {
+    "full_name": "Luis Rodriguez",
+    "group": "11A",
+    "subjects": {
+      "spanish": 68,
+      "english": 69,
+      "social_studies": 96,
+      "science": 65
+    }
+  },
+  {
+    "full_name": "Luis Sanchez",
+    "group": "7C",
+    "subjects": {
+      "spanish": 66,
+      "english": 93,
+      "social_studies": 63,
+      "science": 91
+    }
+  },
+  {
+    "full_name": "Miguel Rodriguez",
+    "group": "11B",
+    "subjects": {
+      "spanish": 91,
+      "english": 98,
+      "social_studies": 62,
+      "science": 68
+    }
+  },
+  {
+    "full_name": "Luis Rodriguez",
+    "group": "8A",
+    "subjects": {
+      "spanish": 64,
+      "english": 76,
+      "social_studies": 70,
+      "science": 99
+    }
+  },
+  {
+    "full_name": "Miguel Gomez",
+    "group": "10C",
+    "subjects": {
+      "spanish": 73,
+      "english": 91,
+      "social_studies": 84,
+      "science": 84
+    }
+  },
+  {
+    "full_name": "Carlos Hernandez",
+    "group": "11B",
+    "subjects": {
+      "spanish": 64,
+      "english": 89,
+      "social_studies": 68,
+      "science": 72
+    }
+  },
+  {
+    "full_name": "Daniela Perez",
+    "group": "11B",
+    "subjects": {
+      "spanish": 95,
+      "english": 97,
+      "social_studies": 86,
+      "science": 87
+    }
+  },
+  {
+    "full_name": "Pedro Lopez",
+    "group": "10B",
+    "subjects": {
+      "spanish": 83,
+      "english": 84,
+      "social_studies": 80,
+      "science": 88
+    }
+  },
+  {
+    "full_name": "Laura Perez",
+    "group": "7C",
+    "subjects": {
+      "spanish": 94,
+      "english": 66,
+      "social_studies": 80,
+      "science": 91
+    }
+  },
+  {
+    "full_name": "Laura Hernandez",
+    "group": "10C",
+    "subjects": {
+      "spanish": 81,
+      "english": 95,
+      "social_studies": 91,
+      "science": 69
+    }
+  },
+  {
+    "full_name": "Sofia Perez",
+    "group": "10A",
+    "subjects": {
+      "spanish": 65,
+      "english": 100,
+      "social_studies": 76,
+      "science": 69
+    }
+  },
+  {
+    "full_name": "Daniela Gomez",
+    "group": "10B",
+    "subjects": {
+      "spanish": 69,
+      "english": 83,
+      "social_studies": 92,
+      "science": 98
+    }
+  },
+  {
+    "full_name": "Luis Martinez",
+    "group": "8A",
+    "subjects": {
+      "spanish": 73,
+      "english": 78,
+      "social_studies": 66,
+      "science": 64
+    }
+  },
+  {
+    "full_name": "Sofia Perez",
+    "group": "7B",
+    "subjects": {
+      "spanish": 83,
+      "english": 63,
+      "social_studies": 76,
+      "science": 76
+    }
+  },
+  {
+    "full_name": "Sofia Martinez",
+    "group": "10A",
+    "subjects": {
+      "spanish": 99,
+      "english": 78,
+      "social_studies": 100,
+      "science": 65
+    }
+  },
+  {
+    "full_name": "Luis Ramirez",
+    "group": "7B",
+    "subjects": {
+      "spanish": 93,
+      "english": 63,
+      "social_studies": 79,
+      "science": 61
+    }
+  },
+  {
+    "full_name": "Laura Hernandez",
+    "group": "8A",
+    "subjects": {
+      "spanish": 61,
+      "english": 82,
+      "social_studies": 72,
+      "science": 70
+    }
+  },
+  {
+    "full_name": "Maria Sanchez",
+    "group": "10C",
+    "subjects": {
+      "spanish": 63,
+      "english": 71,
+      "social_studies": 93,
+      "science": 78
+    }
+  },
+  {
+    "full_name": "Pedro Ramirez",
+    "group": "8B",
+    "subjects": {
+      "spanish": 66,
+      "english": 91,
+      "social_studies": 70,
+      "science": 67
+    }
+  },
+  {
+    "full_name": "Sofia Rodriguez",
+    "group": "9A",
+    "subjects": {
+      "spanish": 73,
+      "english": 68,
+      "social_studies": 63,
+      "science": 80
+    }
+  },
+  {
+    "full_name": "Juan Ramirez",
+    "group": "9C",
+    "subjects": {
+      "spanish": 95,
+      "english": 98,
+      "social_studies": 86,
+      "science": 87
+    }
+  },
+  {
+    "full_name": "Ana Rodriguez",
+    "group": "9B",
+    "subjects": {
+      "spanish": 68,
+      "english": 68,
+      "social_studies": 73,
+      "science": 86
+    }
+  },
+  {
+    "full_name": "Luis Ramirez",
+    "group": "11B",
+    "subjects": {
+      "spanish": 88,
+      "english": 61,
+      "social_studies": 81,
+      "science": 100
+    }
+  },
+  {
+    "full_name": "Sofia Hernandez",
+    "group": "7B",
+    "subjects": {
+      "spanish": 92,
+      "english": 66,
+      "social_studies": 91,
+      "science": 73
+    }
+  },
+  {
+    "full_name": "Juan Sanchez",
+    "group": "7A",
+    "subjects": {
+      "spanish": 74,
+      "english": 61,
+      "social_studies": 94,
+      "science": 73
+    }
+  },
+  {
+    "full_name": "Juan Sanchez",
+    "group": "10B",
+    "subjects": {
+      "spanish": 99,
+      "english": 77,
+      "social_studies": 62,
+      "science": 92
+    }
+  },
+  {
+    "full_name": "Ana Hernandez",
+    "group": "9A",
+    "subjects": {
+      "spanish": 64,
+      "english": 88,
+      "social_studies": 66,
+      "science": 92
+    }
+  },
+  {
+    "full_name": "Pedro Hernandez",
+    "group": "10B",
+    "subjects": {
+      "spanish": 62,
+      "english": 74,
+      "social_studies": 62,
+      "science": 93
+    }
+  },
+  {
+    "full_name": "Maria Lopez",
+    "group": "8B",
+    "subjects": {
+      "spanish": 90,
+      "english": 85,
+      "social_studies": 86,
+      "science": 88
+    }
+  },
+  {
+    "full_name": "Carlos Gomez",
+    "group": "8A",
+    "subjects": {
+      "spanish": 66,
+      "english": 78,
+      "social_studies": 100,
+      "science": 78
+    }
+  },
+  {
+    "full_name": "Carlos Perez",
+    "group": "9C",
+    "subjects": {
+      "spanish": 63,
+      "english": 80,
+      "social_studies": 95,
+      "science": 70
+    }
+  },
+  {
+    "full_name": "Carlos Perez",
+    "group": "10B",
+    "subjects": {
+      "spanish": 95,
+      "english": 73,
+      "social_studies": 70,
+      "science": 60
+    }
+  },
+  {
+    "full_name": "Maria Ramirez",
+    "group": "11C",
+    "subjects": {
+      "spanish": 66,
+      "english": 86,
+      "social_studies": 82,
+      "science": 84
+    }
+  },
+  {
+    "full_name": "Luis Lopez",
+    "group": "7B",
+    "subjects": {
+      "spanish": 88,
+      "english": 98,
+      "social_studies": 83,
+      "science": 93
+    }
+  },
+  {
+    "full_name": "Maria Sanchez",
+    "group": "9B",
+    "subjects": {
+      "spanish": 82,
+      "english": 91,
+      "social_studies": 66,
+      "science": 95
+    }
+  },
+  {
+    "full_name": "Daniela Lopez",
+    "group": "9A",
+    "subjects": {
+      "spanish": 64,
+      "english": 84,
+      "social_studies": 88,
+      "science": 73
+    }
+  },
+  {
+    "full_name": "Laura Ramirez",
+    "group": "9A",
+    "subjects": {
+      "spanish": 71,
+      "english": 94,
+      "social_studies": 76,
+      "science": 88
+    }
+  },
+  {
+    "full_name": "Daniela Rodriguez",
+    "group": "7C",
+    "subjects": {
+      "spanish": 67,
+      "english": 68,
+      "social_studies": 93,
+      "science": 99
+    }
+  },
+  {
+    "full_name": "Miguel Perez",
+    "group": "10B",
+    "subjects": {
+      "spanish": 94,
+      "english": 84,
+      "social_studies": 87,
+      "science": 98
+    }
+  },
+  {
+    "full_name": "Maria Sanchez",
+    "group": "11B",
+    "subjects": {
+      "spanish": 84,
+      "english": 92,
+      "social_studies": 91,
+      "science": 68
+    }
+  },
+  {
+    "full_name": "Laura Lopez",
+    "group": "10A",
+    "subjects": {
+      "spanish": 94,
+      "english": 90,
+      "social_studies": 86,
+      "science": 64
+    }
+  },
+  {
+    "full_name": "Luis Sanchez",
+    "group": "9C",
+    "subjects": {
+      "spanish": 67,
+      "english": 65,
+      "social_studies": 66,
+      "science": 83
+    }
+  },
+  {
+    "full_name": "Juan Martinez",
+    "group": "7A",
+    "subjects": {
+      "spanish": 72,
+      "english": 81,
+      "social_studies": 90,
+      "science": 86
+    }
+  },
+  {
+    "full_name": "Carlos Perez",
+    "group": "7B",
+    "subjects": {
+      "spanish": 83,
+      "english": 64,
+      "social_studies": 61,
+      "science": 70
+    }
+  },
+  {
+    "full_name": "Maria Martinez",
+    "group": "8A",
+    "subjects": {
+      "spanish": 85,
+      "english": 78,
+      "social_studies": 79,
+      "science": 82
+    }
+  },
+  {
+    "full_name": "Laura Sanchez",
+    "group": "11B",
+    "subjects": {
+      "spanish": 92,
+      "english": 99,
+      "social_studies": 74,
+      "science": 96
+    }
+  },
+  {
+    "full_name": "Luis Martinez",
+    "group": "9C",
+    "subjects": {
+      "spanish": 77,
+      "english": 82,
+      "social_studies": 86,
+      "science": 80
+    }
+  },
+  {
+    "full_name": "Pedro Hernandez",
+    "group": "9B",
+    "subjects": {
+      "spanish": 79,
+      "english": 61,
+      "social_studies": 99,
+      "science": 97
+    }
+  },
+  {
+    "full_name": "Luis Perez",
+    "group": "7C",
+    "subjects": {
+      "spanish": 61,
+      "english": 73,
+      "social_studies": 72,
+      "science": 78
+    }
+  },
+  {
+    "full_name": "Luis Martinez",
+    "group": "10C",
+    "subjects": {
+      "spanish": 84,
+      "english": 71,
+      "social_studies": 72,
+      "science": 79
+    }
+  },
+  {
+    "full_name": "Miguel Ramirez",
+    "group": "11C",
+    "subjects": {
+      "spanish": 70,
+      "english": 83,
+      "social_studies": 97,
+      "science": 81
+    }
+  },
+  {
+    "full_name": "Sofia Martinez",
+    "group": "9C",
+    "subjects": {
+      "spanish": 72,
+      "english": 63,
+      "social_studies": 80,
+      "science": 96
+    }
+  },
+  {
+    "full_name": "Daniela Lopez",
+    "group": "10C",
+    "subjects": {
+      "spanish": 71,
+      "english": 87,
+      "social_studies": 99,
+      "science": 67
+    }
+  },
+  {
+    "full_name": "Luis Ramirez",
+    "group": "10B",
+    "subjects": {
+      "spanish": 92,
+      "english": 71,
+      "social_studies": 68,
+      "science": 90
+    }
+  },
+  {
+    "full_name": "Ana Lopez",
+    "group": "9A",
+    "subjects": {
+      "spanish": 67,
+      "english": 95,
+      "social_studies": 82,
+      "science": 87
+    }
+  },
+  {
+    "full_name": "Juan Sanchez",
+    "group": "7B",
+    "subjects": {
+      "spanish": 82,
+      "english": 74,
+      "social_studies": 90,
+      "science": 62
+    }
+  },
+  {
+    "full_name": "Maria Ramirez",
+    "group": "8C",
+    "subjects": {
+      "spanish": 66,
+      "english": 89,
+      "social_studies": 99,
+      "science": 80
+    }
+  },
+  {
+    "full_name": "Carlos Martinez",
+    "group": "11B",
+    "subjects": {
+      "spanish": 64,
+      "english": 67,
+      "social_studies": 74,
+      "science": 83
+    }
+  },
+  {
+    "full_name": "Laura Perez",
+    "group": "9A",
+    "subjects": {
+      "spanish": 100,
+      "english": 84,
+      "social_studies": 69,
+      "science": 91
+    }
+  },
+  {
+    "full_name": "Luis Gomez",
+    "group": "8A",
+    "subjects": {
+      "spanish": 75,
+      "english": 91,
+      "social_studies": 82,
+      "science": 71
+    }
+  },
+  {
+    "full_name": "Laura Perez",
+    "group": "11C",
+    "subjects": {
+      "spanish": 92,
+      "english": 93,
+      "social_studies": 97,
+      "science": 90
+    }
+  },
+  {
+    "full_name": "Daniela Ramirez",
+    "group": "11A",
+    "subjects": {
+      "spanish": 72,
+      "english": 78,
+      "social_studies": 96,
+      "science": 65
+    }
+  },
+  {
+    "full_name": "Juan Ramirez",
+    "group": "9A",
+    "subjects": {
+      "spanish": 70,
+      "english": 67,
+      "social_studies": 79,
+      "science": 87
+    }
+  },
+  {
+    "full_name": "Miguel Sanchez",
+    "group": "7B",
+    "subjects": {
+      "spanish": 96,
+      "english": 95,
+      "social_studies": 73,
+      "science": 71
+    }
+  },
+  {
+    "full_name": "Maria Lopez",
+    "group": "11A",
+    "subjects": {
+      "spanish": 94,
+      "english": 63,
+      "social_studies": 92,
+      "science": 93
+    }
+  },
+  {
+    "full_name": "Sofia Sanchez",
+    "group": "9A",
+    "subjects": {
+      "spanish": 89,
+      "english": 66,
+      "social_studies": 74,
+      "science": 72
+    }
+  },
+  {
+    "full_name": "Daniela Hernandez",
+    "group": "8B",
+    "subjects": {
+      "spanish": 88,
+      "english": 94,
+      "social_studies": 97,
+      "science": 97
+    }
+  },
+  {
+    "full_name": "Daniela Hernandez",
+    "group": "9C",
+    "subjects": {
+      "spanish": 77,
+      "english": 88,
+      "social_studies": 65,
+      "science": 60
+    }
+  },
+  {
+    "full_name": "Sofia Rodriguez",
+    "group": "8C",
+    "subjects": {
+      "spanish": 81,
+      "english": 66,
+      "social_studies": 88,
+      "science": 88
+    }
+  },
+  {
+    "full_name": "Carlos Martinez",
+    "group": "9A",
+    "subjects": {
+      "spanish": 89,
+      "english": 100,
+      "social_studies": 97,
+      "science": 83
+    }
+  },
+  {
+    "full_name": "Sofia Perez",
+    "group": "11C",
+    "subjects": {
+      "spanish": 82,
+      "english": 98,
+      "social_studies": 98,
+      "science": 88
+    }
+  },
+  {
+    "full_name": "Carlos Hernandez",
+    "group": "7B",
+    "subjects": {
+      "spanish": 62,
+      "english": 64,
+      "social_studies": 71,
+      "science": 95
+    }
+  },
+  {
+    "full_name": "Miguel Sanchez",
+    "group": "9B",
+    "subjects": {
+      "spanish": 72,
+      "english": 85,
+      "social_studies": 71,
+      "science": 89
+    }
+  },
+  {
+    "full_name": "Carlos Ramirez",
+    "group": "11A",
+    "subjects": {
+      "spanish": 100,
+      "english": 63,
+      "social_studies": 60,
+      "science": 78
+    }
+  },
+  {
+    "full_name": "Laura Ramirez",
+    "group": "8A",
+    "subjects": {
+      "spanish": 83,
+      "english": 92,
+      "social_studies": 76,
+      "science": 86
+    }
+  },
+  {
+    "full_name": "Daniela Martinez",
+    "group": "10C",
+    "subjects": {
+      "spanish": 97,
+      "english": 74,
+      "social_studies": 75,
+      "science": 78
+    }
+  },
+  {
+    "full_name": "Laura Perez",
+    "group": "10B",
+    "subjects": {
+      "spanish": 97,
+      "english": 78,
+      "social_studies": 93,
+      "science": 99
+    }
+  },
+  {
+    "full_name": "Ana Gomez",
+    "group": "10A",
+    "subjects": {
+      "spanish": 69,
+      "english": 100,
+      "social_studies": 65,
+      "science": 90
+    }
+  },
+  {
+    "full_name": "Laura Hernandez",
+    "group": "8B",
+    "subjects": {
+      "spanish": 72,
+      "english": 80,
+      "social_studies": 83,
+      "science": 76
+    }
+  },
+  {
+    "full_name": "Luis Ramirez",
+    "group": "7C",
+    "subjects": {
+      "spanish": 62,
+      "english": 79,
+      "social_studies": 98,
+      "science": 95
+    }
+  },
+  {
+    "full_name": "Miguel Ramirez",
+    "group": "9A",
+    "subjects": {
+      "spanish": 88,
+      "english": 95,
+      "social_studies": 69,
+      "science": 74
+    }
+  },
+  {
+    "full_name": "Maria Ramirez",
+    "group": "8A",
+    "subjects": {
+      "spanish": 65,
+      "english": 67,
+      "social_studies": 67,
+      "science": 94
+    }
+  },
+  {
+    "full_name": "Sofia Gomez",
+    "group": "8B",
+    "subjects": {
+      "spanish": 98,
+      "english": 90,
+      "social_studies": 60,
+      "science": 70
+    }
+  },
+  {
+    "full_name": "Carlos Lopez",
+    "group": "7C",
+    "subjects": {
+      "spanish": 61,
+      "english": 63,
+      "social_studies": 74,
+      "science": 61
+    }
+  },
+  {
+    "full_name": "Pedro Martinez",
+    "group": "8B",
+    "subjects": {
+      "spanish": 98,
+      "english": 73,
+      "social_studies": 86,
+      "science": 61
+    }
+  },
+  {
+    "full_name": "Luis Martinez",
+    "group": "8B",
+    "subjects": {
+      "spanish": 81,
+      "english": 83,
+      "social_studies": 61,
+      "science": 97
+    }
+  },
+  {
+    "full_name": "Maria Lopez",
+    "group": "10B",
+    "subjects": {
+      "spanish": 62,
+      "english": 86,
+      "social_studies": 60,
+      "science": 68
+    }
+  },
+  {
+    "full_name": "Luis Hernandez",
+    "group": "8B",
+    "subjects": {
+      "spanish": 89,
+      "english": 78,
+      "social_studies": 93,
+      "science": 83
+    }
+  },
+  {
+    "full_name": "Daniela Perez",
+    "group": "10B",
+    "subjects": {
+      "spanish": 67,
+      "english": 87,
+      "social_studies": 91,
+      "science": 60
+    }
+  },
+  {
+    "full_name": "Pedro Martinez",
+    "group": "7C",
+    "subjects": {
+      "spanish": 64,
+      "english": 88,
+      "social_studies": 96,
+      "science": 77
+    }
+  },
+  {
+    "full_name": "Sofia Lopez",
+    "group": "11C",
+    "subjects": {
+      "spanish": 68,
+      "english": 71,
+      "social_studies": 99,
+      "science": 78
+    }
+  },
+  {
+    "full_name": "Juan Sanchez",
+    "group": "11B",
+    "subjects": {
+      "spanish": 74,
+      "english": 85,
+      "social_studies": 99,
+      "science": 98
+    }
+  },
+  {
+    "full_name": "Maria Sanchez",
+    "group": "8C",
+    "subjects": {
+      "spanish": 100,
+      "english": 78,
+      "social_studies": 95,
+      "science": 67
+    }
+  },
+  {
+    "full_name": "Juan Rodriguez",
+    "group": "7A",
+    "subjects": {
+      "spanish": 85,
+      "english": 98,
+      "social_studies": 98,
+      "science": 85
+    }
+  },
+  {
+    "full_name": "Carlos Sanchez",
+    "group": "10B",
+    "subjects": {
+      "spanish": 65,
+      "english": 80,
+      "social_studies": 87,
+      "science": 99
+    }
+  },
+  {
+    "full_name": "Carlos Ramirez",
+    "group": "10B",
+    "subjects": {
+      "spanish": 87,
+      "english": 77,
+      "social_studies": 79,
+      "science": 97
+    }
+  },
+  {
+    "full_name": "Pedro Gomez",
+    "group": "8A",
+    "subjects": {
+      "spanish": 71,
+      "english": 61,
+      "social_studies": 93,
+      "science": 69
+    }
+  },
+  {
+    "full_name": "Luis Rodriguez",
+    "group": "7C",
+    "subjects": {
+      "spanish": 73,
+      "english": 80,
+      "social_studies": 81,
+      "science": 72
+    }
+  },
+  {
+    "full_name": "Carlos Hernandez",
+    "group": "9B",
+    "subjects": {
+      "spanish": 71,
+      "english": 93,
+      "social_studies": 91,
+      "science": 90
+    }
+  },
+  {
+    "full_name": "Maria Martinez",
+    "group": "11C",
+    "subjects": {
+      "spanish": 64,
+      "english": 98,
+      "social_studies": 77,
+      "science": 80
+    }
+  },
+  {
+    "full_name": "Luis Martinez",
+    "group": "11A",
+    "subjects": {
+      "spanish": 82,
+      "english": 63,
+      "social_studies": 80,
+      "science": 100
+    }
+  },
+  {
+    "full_name": "Sofia Rodriguez",
+    "group": "11A",
+    "subjects": {
+      "spanish": 94,
+      "english": 85,
+      "social_studies": 91,
+      "science": 89
+    }
+  },
+  {
+    "full_name": "Juan Perez",
+    "group": "11A",
+    "subjects": {
+      "spanish": 80,
+      "english": 75,
+      "social_studies": 98,
+      "science": 83
+    }
+  },
+  {
+    "full_name": "Daniela Perez",
+    "group": "10C",
+    "subjects": {
+      "spanish": 67,
+      "english": 73,
+      "social_studies": 100,
+      "science": 100
+    }
+  },
+  {
+    "full_name": "Carlos Lopez",
+    "group": "8B",
+    "subjects": {
+      "spanish": 83,
+      "english": 82,
+      "social_studies": 90,
+      "science": 66
+    }
+  },
+  {
+    "full_name": "Ana Rodriguez",
+    "group": "8C",
+    "subjects": {
+      "spanish": 75,
+      "english": 86,
+      "social_studies": 90,
+      "science": 60
+    }
+  },
+  {
+    "full_name": "Maria Perez",
+    "group": "11A",
+    "subjects": {
+      "spanish": 73,
+      "english": 66,
+      "social_studies": 83,
+      "science": 71
+    }
+  },
+  {
+    "full_name": "Miguel Lopez",
+    "group": "7B",
+    "subjects": {
+      "spanish": 99,
+      "english": 66,
+      "social_studies": 93,
+      "science": 82
+    }
+  },
+  {
+    "full_name": "Laura Hernandez",
+    "group": "7A",
+    "subjects": {
+      "spanish": 61,
+      "english": 68,
+      "social_studies": 74,
+      "science": 66
+    }
+  },
+  {
+    "full_name": "Daniela Perez",
+    "group": "9C",
+    "subjects": {
+      "spanish": 84,
+      "english": 91,
+      "social_studies": 95,
+      "science": 60
+    }
+  },
+  {
+    "full_name": "Miguel Martinez",
+    "group": "10B",
+    "subjects": {
+      "spanish": 83,
+      "english": 86,
+      "social_studies": 94,
+      "science": 85
+    }
+  },
+  {
+    "full_name": "Luis Rodriguez",
+    "group": "9A",
+    "subjects": {
+      "spanish": 96,
+      "english": 65,
+      "social_studies": 75,
+      "science": 88
+    }
+  },
+  {
+    "full_name": "Maria Martinez",
+    "group": "7C",
+    "subjects": {
+      "spanish": 84,
+      "english": 64,
+      "social_studies": 100,
+      "science": 61
+    }
+  },
+  {
+    "full_name": "Ana Gomez",
+    "group": "11C",
+    "subjects": {
+      "spanish": 96,
+      "english": 90,
+      "social_studies": 92,
+      "science": 65
+    }
+  },
+  {
+    "full_name": "Sofia Martinez",
+    "group": "7B",
+    "subjects": {
+      "spanish": 74,
+      "english": 86,
+      "social_studies": 96,
+      "science": 91
+    }
+  },
+  {
+    "full_name": "Luis Lopez",
+    "group": "11B",
+    "subjects": {
+      "spanish": 78,
+      "english": 86,
+      "social_studies": 73,
+      "science": 100
+    }
+  },
+  {
+    "full_name": "Sofia Sanchez",
+    "group": "8A",
+    "subjects": {
+      "spanish": 81,
+      "english": 87,
+      "social_studies": 89,
+      "science": 80
+    }
+  },
+  {
+    "full_name": "Sofia Rodriguez",
+    "group": "9B",
+    "subjects": {
+      "spanish": 78,
+      "english": 67,
+      "social_studies": 90,
+      "science": 72
+    }
+  },
+  {
+    "full_name": "Maria Hernandez",
+    "group": "9B",
+    "subjects": {
+      "spanish": 86,
+      "english": 70,
+      "social_studies": 68,
+      "science": 92
+    }
+  },
+  {
+    "full_name": "Sofia Martinez",
+    "group": "8A",
+    "subjects": {
+      "spanish": 86,
+      "english": 82,
+      "social_studies": 100,
+      "science": 87
+    }
+  },
+  {
+    "full_name": "Laura Rodriguez",
+    "group": "8A",
+    "subjects": {
+      "spanish": 61,
+      "english": 73,
+      "social_studies": 97,
+      "science": 72
+    }
+  },
+  {
+    "full_name": "Laura Perez",
+    "group": "11B",
+    "subjects": {
+      "spanish": 77,
+      "english": 72,
+      "social_studies": 77,
+      "science": 70
+    }
+  },
+  {
+    "full_name": "Laura Hernandez",
+    "group": "11B",
+    "subjects": {
+      "spanish": 85,
+      "english": 97,
+      "social_studies": 70,
+      "science": 88
+    }
+  },
+  {
+    "full_name": "Pedro Sanchez",
+    "group": "11C",
+    "subjects": {
+      "spanish": 94,
+      "english": 65,
+      "social_studies": 88,
+      "science": 96
+    }
+  },
+  {
+    "full_name": "Carlos Lopez",
+    "group": "10A",
+    "subjects": {
+      "spanish": 89,
+      "english": 93,
+      "social_studies": 83,
+      "science": 77
+    }
+  },
+  {
+    "full_name": "Juan Lopez",
+    "group": "8B",
+    "subjects": {
+      "spanish": 64,
+      "english": 96,
+      "social_studies": 94,
+      "science": 80
+    }
+  },
+  {
+    "full_name": "Maria Martinez",
+    "group": "11A",
+    "subjects": {
+      "spanish": 89,
+      "english": 62,
+      "social_studies": 74,
+      "science": 66
+    }
+  },
+  {
+    "full_name": "Juan Martinez",
+    "group": "11C",
+    "subjects": {
+      "spanish": 83,
+      "english": 95,
+      "social_studies": 96,
+      "science": 100
+    }
+  },
+  {
+    "full_name": "Daniela Perez",
+    "group": "8A",
+    "subjects": {
+      "spanish": 79,
+      "english": 78,
+      "social_studies": 72,
+      "science": 98
+    }
+  },
+  {
+    "full_name": "Luis Hernandez",
+    "group": "7B",
+    "subjects": {
+      "spanish": 75,
+      "english": 97,
+      "social_studies": 83,
+      "science": 69
+    }
+  },
+  {
+    "full_name": "David Diaz ",
+    "group": "12B",
+    "subjects": {
+      "spanish": 98,
+      "english": 98,
+      "social_studies": 98,
+      "science": 99
+    }
+  }
+]
